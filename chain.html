@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#F7F8FA">
+<meta name="description" content="Trace the Chain: step through 24 cross-domain ripple chains one step at a time.">
+<title>Trace the Chain · Nexus</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Nexus">
+<link rel="stylesheet" href="./assets/style.css">
+</head>
+<body data-page="chain">
+<a class="skip" href="#main">Skip to content</a>
+<header data-top></header>
+<main id="main">
+  <div id="list-view">
+    <section class="page-head">
+      <span class="eyebrow">✦ 24 ripple chains</span>
+      <h1>Trace the Chain</h1>
+      <p class="lead"><b>The point:</b> pick a chain and follow it one ripple at a time, from the spark to the third-order effects.</p>
+      <p class="lead">Tap domain chips to combine fields. A chain shows up if it touches any domain you picked.</p>
+    </section>
+    <section class="card" aria-label="Filters" style="margin-top:14px">
+      <div class="chips" id="domain-chips" role="group" aria-label="Filter by domain"></div>
+      <div class="filters inline" style="margin-top:12px">
+        <div class="field search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><label class="sr-only" for="q">Search chains</label><input id="q" type="search" placeholder="Search chains, e.g. canal, chips" autocomplete="off"></div>
+        <div class="field select"><label class="sr-only" for="evidence">Evidence rating</label><select id="evidence"><option value="">All evidence ratings</option><option value="well-documented">well-documented</option><option value="mixed-evidence">mixed-evidence</option></select></div>
+      </div>
+      <div class="row-between" style="margin-top:10px"><span class="count" id="match-count" aria-live="polite"></span><button class="linkbtn" id="clear" type="button">Clear</button></div>
+    </section>
+    <section class="block" aria-label="Chains" style="margin-top:16px">
+      <div class="chain-list" id="chain-list"></div>
+    </section>
+  </div>
+
+  <div id="chain-view" hidden></div>
+</main>
+<footer data-foot></footer>
+<nav data-tabs></nav>
+<script src="./assets/common.js"></script>
+<script src="./assets/chain.js"></script>
+</body>
+</html>

@@ -1,0 +1,1581 @@
+[
+  {
+    "id": "red-sea-uk-food",
+    "title": "Red Sea attacks to UK food prices",
+    "trigger": "From late 2023, Houthi forces in Yemen attacked ships in the Red Sea.",
+    "domains": [
+      "History & Geopolitics",
+      "Supply Chains & Trade",
+      "Money & Markets",
+      "Everyday Life"
+    ],
+    "strength": "well-documented",
+    "steps": [
+      {
+        "step": 1,
+        "order": 1,
+        "domain": "History & Geopolitics",
+        "event": "Attacks on merchant ships in the Red Sea and Bab-el-Mandeb.",
+        "mechanism": "A narrow sea lane becomes dangerous, so it turns into a chokepoint in practice.",
+        "say_it": "A war far away made one narrow sea lane too risky to use."
+      },
+      {
+        "step": 2,
+        "order": 1,
+        "domain": "Supply Chains & Trade",
+        "event": "Hundreds of ships rerouted around South Africa.",
+        "mechanism": "Going round the Cape of Good Hope adds weeks and fuel, which cuts the number of trips each ship can make.",
+        "say_it": "Ships went the long way round Africa, so each trip took longer and cost more."
+      },
+      {
+        "step": 3,
+        "order": 2,
+        "domain": "Money & Markets",
+        "event": "Container freight rates jumped.",
+        "mechanism": "Longer trips tie up ships and containers, so spare capacity shrinks and prices rise.",
+        "say_it": "Fewer free ships meant shipping prices went up fast."
+      },
+      {
+        "step": 4,
+        "order": 3,
+        "domain": "Everyday Life",
+        "event": "Importers and shops faced higher costs, with pressure on UK grocery prices.",
+        "mechanism": "Imported food carries shipping costs, but shops, contracts and competition decide how much reaches the shelf.",
+        "say_it": "Some of that extra cost can end up in the weekly shop, but not all of it does."
+      }
+    ],
+    "shared_models": [
+      "bottlenecks-and-chokepoints",
+      "second-order-thinking",
+      "unintended-consequences"
+    ],
+    "what_people_miss": "Shipping is only one cost in a food price. Energy, wages, weather and the pound also matter, so don't pin UK food inflation on the Red Sea alone.",
+    "sources": [
+      {
+        "title": "Red Sea crisis (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Red_Sea_crisis"
+      },
+      {
+        "title": "Red Sea crisis fuels container rates, UK food inflation still high: the week in data (Just Food)",
+        "url": "https://www.just-food.com/features/red-sea-crisis-fuels-container-rates-uk-food-inflation-still-high-the-week-in-data/"
+      }
+    ]
+  },
+  {
+    "id": "ever-given-suez-2021",
+    "title": "One stuck ship in the Suez Canal",
+    "trigger": "On 23 March 2021 the container ship Ever Given ran aground and blocked the Suez Canal.",
+    "domains": [
+      "Supply Chains & Trade",
+      "History & Geopolitics",
+      "Money & Markets"
+    ],
+    "strength": "well-documented",
+    "steps": [
+      {
+        "step": 1,
+        "order": 1,
+        "domain": "Supply Chains & Trade",
+        "event": "The Ever Given wedged across the canal and blocked it for six days.",
+        "mechanism": "A single failure at a chokepoint stops everything that passes through it.",
+        "say_it": "One ship got stuck, and a whole trade route stopped."
+      },
+      {
+        "step": 2,
+        "order": 2,
+        "domain": "Supply Chains & Trade",
+        "event": "Ships queued on both sides, and some went round Africa.",
+        "mechanism": "There is no quick alternative route, so delays pile up behind the blockage.",
+        "say_it": "Ships had to wait or take the long way round."
+      },
+      {
+        "step": 3,
+        "order": 2,
+        "domain": "History & Geopolitics",
+        "event": "Egypt impounded the ship while it sought compensation.",
+        "mechanism": "A blockage becomes a legal and diplomatic dispute over who pays.",
+        "say_it": "Then it turned into a fight over who pays the bill."
+      },
+      {
+        "step": 4,
+        "order": 3,
+        "domain": "Money & Markets",
+        "event": "Insurers and cargo owners dealt with claims and late deliveries.",
+        "mechanism": "Delays ripple into contracts, stock levels and insurance costs after the canal reopens.",
+        "say_it": "Even after the canal reopened, the delays kept rippling through for weeks."
+      }
+    ],
+    "shared_models": [
+      "bottlenecks-and-chokepoints",
+      "second-order-thinking",
+      "unintended-consequences"
+    ],
+    "what_people_miss": "Headlines quoted huge 'per hour' costs. Treat those as rough estimates, because a delay is not the same as lost trade.",
+    "sources": [
+      {
+        "title": "2021 Suez Canal obstruction (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/2021_Suez_Canal_obstruction"
+      },
+      {
+        "title": "Suez Canal blockage is delaying an estimated $400 million an hour in goods (CNBC)",
+        "url": "https://www.cnbc.com/2021/03/25/suez-canal-blockage-is-delaying-an-estimated-400-million-an-hour-in-goods.html"
+      }
+    ]
+  },
+  {
+    "id": "suez-closed-1967-tankers",
+    "title": "The canal closed for eight years, and ships got huge",
+    "trigger": "In June 1967 Egypt closed the Suez Canal, and it stayed shut until June 1975.",
+    "domains": [
+      "History & Geopolitics",
+      "Energy & Resources",
+      "Supply Chains & Trade",
+      "Tech & AI"
+    ],
+    "strength": "mixed-evidence",
+    "steps": [
+      {
+        "step": 1,
+        "order": 1,
+        "domain": "History & Geopolitics",
+        "event": "Egypt closed the canal after the Six-Day War.",
+        "mechanism": "A political conflict shuts a trade chokepoint for years, not days.",
+        "say_it": "A war closed the canal, and it stayed closed for eight years."
+      },
+      {
+        "step": 2,
+        "order": 2,
+        "domain": "Energy & Resources",
+        "event": "Oil tankers had to sail around the Cape of Good Hope.",
+        "mechanism": "A much longer route makes each trip cost more per barrel.",
+        "say_it": "Oil tankers had to go all the way round Africa."
+      },
+      {
+        "step": 3,
+        "order": 3,
+        "domain": "Tech & AI",
+        "event": "Shipowners had a strong reason to build much bigger tankers.",
+        "mechanism": "Bigger ships carry more per trip, which spreads the cost of the longer route. The canal's limited depth had also held ship sizes back.",
+        "say_it": "The long route made giant tankers worth building."
+      },
+      {
+        "step": 4,
+        "order": 3,
+        "domain": "Supply Chains & Trade",
+        "event": "Ports and shipyards adapted to very large crude carriers.",
+        "mechanism": "A change in ships forces changes in the places that load and unload them.",
+        "say_it": "Bigger ships meant ports had to change too."
+      }
+    ],
+    "shared_models": [
+      "bottlenecks-and-chokepoints",
+      "unintended-consequences",
+      "path-dependence"
+    ],
+    "what_people_miss": "Tankers were already growing before 1967. The closure added pressure, but it was not the only cause, so call this link plausible rather than proven.",
+    "sources": [
+      {
+        "title": "Closure of the Suez Canal (1967–1975) (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Closure_of_the_Suez_Canal_(1967%E2%80%931975)"
+      },
+      {
+        "title": "How did the Suez Canal closure from 1967 to 1975 affect oil transportation? (Britannica)",
+        "url": "https://www.britannica.com/topic/How-did-the-Suez-Canal-closure-from-1967-to-1975-affect-oil-transportation"
+      }
+    ]
+  },
+  {
+    "id": "panama-drought-shipping",
+    "title": "A drought in Panama slows world shipping",
+    "trigger": "Low rainfall in 2023 pushed Gatún Lake to very low levels.",
+    "domains": [
+      "Science & Nature",
+      "Supply Chains & Trade",
+      "Energy & Resources",
+      "Money & Markets",
+      "Everyday Life"
+    ],
+    "strength": "well-documented",
+    "steps": [
+      {
+        "step": 1,
+        "order": 1,
+        "domain": "Science & Nature",
+        "event": "A drought, made more likely by El Niño, lowered rainfall over Panama.",
+        "mechanism": "The canal's locks use fresh water from the lake for every ship that passes.",
+        "say_it": "Less rain meant less water in the lake that runs the canal."
+      },
+      {
+        "step": 2,
+        "order": 2,
+        "domain": "Supply Chains & Trade",
+        "event": "The canal authority cut daily transits and limited how deep ships could sit.",
+        "mechanism": "Less water means fewer ships, and lighter ships, so queues build up.",
+        "say_it": "Fewer ships could pass, and they had to carry less."
+      },
+      {
+        "step": 3,
+        "order": 2,
+        "domain": "Everyday Life",
+        "event": "The lake also supplies drinking water for millions of people.",
+        "mechanism": "Shipping and drinking water compete for the same limited resource.",
+        "say_it": "The same lake gives people their drinking water, so ships and homes compete."
+      },
+      {
+        "step": 4,
+        "order": 3,
+        "domain": "Energy & Resources",
+        "event": "Shipping rates for gas carriers through the canal hit record highs.",
+        "mechanism": "Scarce slots and detours raise the cost of moving fuel like LPG.",
+        "say_it": "Moving gas through the canal got much more expensive."
+      }
+    ],
+    "shared_models": [
+      "bottlenecks-and-chokepoints",
+      "tragedy-of-the-commons",
+      "second-order-thinking"
+    ],
+    "what_people_miss": "A climate link is easy to overstate. One attribution study found the drought unlikely without El Niño, but no clear long-term drying trend in Panama's rainfall.",
+    "sources": [
+      {
+        "title": "Drought is limiting ship traffic through the Panama Canal (US EIA)",
+        "url": "https://www.eia.gov/todayinenergy/detail.php?id=60842"
+      },
+      {
+        "title": "Drought behind Panama Canal's 2023 shipping disruption unlikely without El Niño (Carbon Brief)",
+        "url": "https://www.carbonbrief.org/drought-behind-panama-canals-2023-shipping-disruption-unlikely-without-el-nino"
+      }
+    ]
+  },
+  {
+    "id": "hormuz-2026-energy-fertiliser",
+    "title": "The Strait of Hormuz and the price of almost everything",
+    "trigger": "From 28 February 2026, shipping through the Strait of Hormuz was largely blocked during the war with Iran.",
+    "domains": [
+      "History & Geopolitics",
+      "Energy & Resources",
+      "Supply Chains & Trade",
+      "Everyday Life"
+    ],
+    "strength": "well-documented",
+    "steps": [
+      {
+        "step": 1,
+        "order": 1,
+        "domain": "History & Geopolitics",
+        "event": "Iran largely blocked the strait after the US and Israel launched air strikes.",
+        "mechanism": "A narrow passage carries a large share of the world's seaborne oil and gas.",
+        "say_it": "A war shut one of the world's most important energy routes."
+      },
+      {
+        "step": 2,
+        "order": 2,
+        "domain": "Energy & Resources",
+        "event": "Oil prices rose faster than in any other recent conflict, with Brent passing $100.",
+        "mechanism": "Lost supply with few quick substitutes pushes prices up sharply.",
+        "say_it": "Oil got scarce, so the price jumped fast."
+      },
+      {
+        "step": 3,
+        "order": 2,
+        "domain": "Supply Chains & Trade",
+        "event": "Fertiliser, aluminium and helium supplies were also disrupted.",
+        "mechanism": "The Gulf is a major hub for fertiliser exports, so the shock spreads beyond oil.",
+        "say_it": "It wasn't just oil. Fertiliser and other goods got hit too."
+      },
+      {
+        "step": 4,
+        "order": 3,
+        "domain": "Everyday Life",
+        "event": "Higher energy and fertiliser costs feed into transport and food prices.",
+        "mechanism": "Energy and fertiliser are inputs to almost everything people buy.",
+        "say_it": "When energy and fertiliser cost more, everyday prices tend to follow."
+      }
+    ],
+    "shared_models": [
+      "bottlenecks-and-chokepoints",
+      "second-order-thinking",
+      "feedback-loops"
+    ],
+    "what_people_miss": "This is a fast-moving 2026 story. Check the latest news before quoting prices or saying the strait is still blocked.",
+    "sources": [
+      {
+        "title": "2026 Strait of Hormuz crisis (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+      }
+    ]
+  },
+  {
+    "id": "chip-shortage-car-prices",
+    "title": "Covid, chips and the price of a used car",
+    "trigger": "In 2020 carmakers cut chip orders, expecting sales to fall.",
+    "domains": [
+      "Human Behaviour",
+      "Tech & AI",
+      "Supply Chains & Trade",
+      "Money & Markets",
+      "Everyday Life"
+    ],
+    "strength": "well-documented",
+    "steps": [
+      {
+        "step": 1,
+        "order": 1,
+        "domain": "Human Behaviour",
+        "event": "Carmakers predicted a sales slump and cancelled chip orders.",
+        "mechanism": "A forecast based on the first weeks of the pandemic turned out wrong.",
+        "say_it": "Car companies guessed sales would crash, so they cancelled chip orders."
+      },
+      {
+        "step": 2,
+        "order": 2,
+        "domain": "Tech & AI",
+        "event": "Chip factories filled that space with orders from electronics makers.",
+        "mechanism": "People working from home bought laptops and gadgets, so chip demand shifted.",
+        "say_it": "Chip makers gave that space to laptop and gadget companies instead."
+      },
+      {
+        "step": 3,
+        "order": 2,
+        "domain": "Supply Chains & Trade",
+        "event": "When car demand bounced back, chips weren't there, and factories paused.",
+        "mechanism": "Chips are a small part that can't be swapped, so a missing chip stops a whole car.",
+        "say_it": "When buyers came back, the chips weren't there, so car plants stopped."
+      },
+      {
+        "step": 4,
+        "order": 3,
+        "domain": "Money & Markets",
+        "event": "New car supply fell short, and buyers turned to used cars.",
+        "mechanism": "A shortage in new cars spills into the used market.",
+        "say_it": "People who couldn't get a new car bought a used one instead."
+      },
+      {
+        "step": 5,
+        "order": 3,
+        "domain": "Everyday Life",
+        "event": "Used car prices rose sharply and added to US inflation in 2021.",
+        "mechanism": "One bottleneck shows up in a headline inflation number.",
+        "say_it": "Used car prices shot up, and that pushed up inflation."
+      }
+    ],
+    "shared_models": [
+      "bottlenecks-and-chokepoints",
+      "second-order-thinking",
+      "unintended-consequences",
+      "feedback-loops"
+    ],
+    "what_people_miss": "The shortage had several causes, including drought in Taiwan and fires at chip plants. Cancelled orders were a big part, not the whole story.",
+    "sources": [
+      {
+        "title": "2020–2023 global chip shortage (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/2020%E2%80%932023_global_chip_shortage"
+      },
+      {
+        "title": "Semiconductor Shortages, Vehicle Production, and Prices (Federal Reserve Bank of Cleveland)",
+        "url": "https://www.clevelandfed.org/publications/economic-commentary/2021/ec-202117-semiconductor-shortages-vehicle-production-prices"
+      }
+    ]
+  },
+  {
+    "id": "taiwan-chips-ai-geopolitics",
+    "title": "Taiwan's chips, AI and the silicon shield",
+    "trigger": "Most of the world's most advanced chips are made in Taiwan, mainly by TSMC.",
+    "domains": [
+      "Tech & AI",
+      "History & Geopolitics",
+      "Supply Chains & Trade",
+      "Money & Markets"
+    ],
+    "strength": "well-documented",
+    "steps": [
+      {
+        "step": 1,
+        "order": 1,
+        "domain": "Tech & AI",
+        "event": "Advanced chipmaking is concentrated in a few factories in Taiwan.",
+        "mechanism": "Decades of specialisation made one place the bottleneck for top chips.",
+        "say_it": "The best chips mostly come from one island."
+      },
+      {
+        "step": 2,
+        "order": 2,
+        "domain": "Supply Chains & Trade",
+        "event": "AI data centres, phones and cars all depend on that supply.",
+        "mechanism": "Many industries share one upstream supplier.",
+        "say_it": "AI, phones and cars all rely on the same chip supply."
+      },
+      {
+        "step": 3,
+        "order": 2,
+        "domain": "History & Geopolitics",
+        "event": "This dependence is often called Taiwan's 'silicon shield'.",
+        "mechanism": "The idea is that the world has a strong reason to keep Taiwan stable.",
+        "say_it": "Some argue the chips make other countries want to protect Taiwan."
+      },
+      {
+        "step": 4,
+        "order": 3,
+        "domain": "Money & Markets",
+        "event": "Governments subsidise new chip plants in the US, Japan and Europe.",
+        "mechanism": "Fear of a chokepoint pushes countries to pay for backup supply.",
+        "say_it": "Worried governments are paying to build chip factories closer to home."
+      }
+    ],
+    "shared_models": [
+      "bottlenecks-and-chokepoints",
+      "path-dependence",
+      "comparative-advantage"
+    ],
+    "what_people_miss": "The 'silicon shield' is a theory about deterrence, not a proven fact. And building new fabs takes years, so backup supply is slow.",
+    "sources": [
+      {
+        "title": "2020–2023 global chip shortage (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/2020%E2%80%932023_global_chip_shortage"
+      },
+      {
+        "title": "TSMC says 2021 output of key auto chip component up 60% versus last year (CNBC)",
+        "url": "https://www.cnbc.com/2021/05/21/tsmc-says-2021-output-of-key-auto-chip-component-up-60percent-versus-last-year.html"
+      }
+    ]
+  },
+  {
+    "id": "rates-mortgages-startups-watches",
+    "title": "Higher interest rates hit homes, startups and luxury watches",
+    "trigger": "Central banks raised interest rates sharply from 2022 to fight inflation.",
+    "domains": [
+      "Money & Markets",
+      "Everyday Life",
+      "Tech & AI",
+      "Human Behaviour"
+    ],
+    "strength": "well-documented",
+    "steps": [
+      {
+        "step": 1,
+        "order": 1,
+        "domain": "Money & Markets",
+        "event": "Central banks raised rates, making borrowing more expensive.",
+        "mechanism": "Rates are the price of money, so they touch almost every loan and investment.",
+        "say_it": "Borrowing money got more expensive across the board."
+      },
+      {
+        "step": 2,
+        "order": 2,
+        "domain": "Everyday Life",
+        "event": "UK mortgage rates rose, and fixed deals expiring meant payment shocks.",
+        "mechanism": "Fixed-rate deals delay the pain until the deal ends.",
+        "say_it": "Lots of homeowners only felt it when their fixed deal ran out."
+      },
+      {
+        "step": 3,
+        "order": 2,
+        "domain": "Tech & AI",
+        "event": "Startup funding fell, valuations dropped and tech layoffs rose.",
+        "mechanism": "When safe savings pay more, investors pay less for risky future profits.",
+        "say_it": "Investors got pickier, so startups raised less money and cut jobs."
+      },
+      {
+        "step": 4,
+        "order": 3,
+        "domain": "Human Behaviour",
+        "event": "Luxury watch resale prices fell from their 2022 peak.",
+        "mechanism": "Speculative buyers pulled back, and crypto losses hurt some demand too.",
+        "say_it": "People stopped splurging on fancy watches, so resale prices dropped."
+      }
+    ],
+    "shared_models": [
+      "second-order-thinking",
+      "feedback-loops"
+    ],
+    "what_people_miss": "Rates weren't the only cause. The watch boom was also a speculative bubble, and tech had over-hired in the pandemic.",
+    "sources": [
+      {
+        "title": "Bank of England base rate changes and your mortgage (Nationwide)",
+        "url": "https://www.nationwide.co.uk/mortgages/bank-of-england-base-rate-changes-and-your-mortgage"
+      },
+      {
+        "title": "UK homeowners face huge rise in payments when fixed-rate mortgages expire (The Guardian)",
+        "url": "https://www.theguardian.com/money/2023/jun/17/uk-homeowners-face-huge-rise-in-payments-when-fixed-rate-mortgages-expire"
+      },
+      {
+        "title": "Tech leaders reckon with higher interest rates, down rounds and layoffs (CNBC)",
+        "url": "https://www.cnbc.com/2022/11/15/tech-leaders-reckon-with-higher-interest-rates-down-rounds-and-layoffs.html"
+      },
+      {
+        "title": "The great Rolex recession (Yahoo Finance)",
+        "url": "https://finance.yahoo.com/news/great-rolex-recession-fed-crushed-220017195.html"
+      }
+    ]
+  },
+  {
+    "id": "ldi-pension-crisis-2022",
+    "title": "The UK mini-budget and the pension fund spiral",
+    "trigger": "In September 2022 the UK mini-budget triggered a sharp jump in gilt yields.",
+    "domains": [
+      "Politics & Law",
+      "Money & Markets",
+      "Everyday Life"
+    ],
+    "strength": "well-documented",
+    "steps": [
+      {
+        "step": 1,
+        "order": 1,
+        "domain": "Politics & Law",
+        "event": "The mini-budget spooked markets, and gilt yields jumped.",
+        "mechanism": "A policy surprise changed how investors priced UK government debt.",
+        "say_it": "A surprise budget shook the market for UK government bonds."
+      },
+      {
+        "step": 2,
+        "order": 2,
+        "domain": "Money & Markets",
+        "event": "Pension funds using LDI strategies faced big margin calls.",
+        "mechanism": "LDI uses borrowing or derivatives, so falling bond prices trigger demands for cash.",
+        "say_it": "Pension funds that borrowed to hedge suddenly had to find cash fast."
+      },
+      {
+        "step": 3,
+        "order": 3,
+        "domain": "Money & Markets",
+        "event": "Funds sold gilts to raise cash, pushing prices down further.",
+        "mechanism": "Forced selling causes more losses, which forces more selling: a reinforcing loop.",
+        "say_it": "Selling pushed prices down, which forced even more selling."
+      },
+      {
+        "step": 4,
+        "order": 3,
+        "domain": "Politics & Law",
+        "event": "The Bank of England stepped in to buy gilts and calm the market.",
+        "mechanism": "A central bank can break a spiral by becoming a buyer.",
+        "say_it": "The Bank of England stepped in to stop the spiral."
+      }
+    ],
+    "shared_models": [
+      "feedback-loops",
+      "unintended-consequences",
+      "tipping-points"
+    ],
+    "what_people_miss": "LDI was meant to reduce risk for pensions. The hidden risk was needing cash quickly when prices moved fast.",
+    "sources": [
+      {
+        "title": "The UK LDI crisis (Federal Reserve Bank of Chicago)",
+        "url": "https://www.chicagofed.org/publications/chicago-fed-letter/2023/480"
+      },
+      {
+        "title": "Lessons from the UK's liability-driven investment crisis (IMF)",
+        "url": "https://www.imf.org/en/publications/selected-issues-papers/issues/2023/07/13/lessons-from-the-united-kingdoms-liability-driven-inv"
+      }
+    ]
+  },
+  {
+    "id": "ai-datacentres-power-copper",
+    "title": "AI data centres, power grids and copper",
+    "trigger": "The AI boom is driving a wave of new data centres.",
+    "domains": [
+      "Tech & AI",
+      "Energy & Resources",
+      "Money & Markets",
+      "Politics & Law"
+    ],
+    "strength": "well-documented",
+    "steps": [
+      {
+        "step": 1,
+        "order": 1,
+        "domain": "Tech & AI",
+        "event": "Training and running AI models needs huge numbers of servers.",
+        "mechanism": "Computing at scale turns into a large, steady demand for electricity.",
+        "say_it": "AI runs on servers, and servers need a lot of power."
+      },
+      {
+        "step": 2,
+        "order": 2,
+        "domain": "Energy & Resources",
+        "event": "The IEA projects data centre electricity use roughly doubling by 2030.",
+        "mechanism": "New demand lands on grids that take years to expand.",
+        "say_it": "Data centres could use about twice as much electricity by 2030."
+      },
+      {
+        "step": 3,
+        "order": 2,
+        "domain": "Money & Markets",
+        "event": "Tech firms sign long power deals, including restarting a nuclear reactor for Microsoft.",
+        "mechanism": "Big buyers lock in supply, which can revive old power plants.",
+        "say_it": "Tech giants are paying to bring power plants back online."
+      },
+      {
+        "step": 4,
+        "order": 3,
+        "domain": "Energy & Resources",
+        "event": "Grids, cables and data centres need more copper.",
+        "mechanism": "Electricity moves through copper, so power demand pulls on mining.",
+        "say_it": "More power means more wires, and more wires means more copper."
+      },
+      {
+        "step": 5,
+        "order": 3,
+        "domain": "Politics & Law",
+        "event": "Planning, grid connections and local concerns become bottlenecks.",
+        "mechanism": "Building power lines and plants needs permits and public consent.",
+        "say_it": "The slow part isn't the servers, it's getting power to them."
+      }
+    ],
+    "shared_models": [
+      "bottlenecks-and-chokepoints",
+      "second-order-thinking",
+      "jevons-paradox"
+    ],
+    "what_people_miss": "The IEA also says data centres stay a small share of global electricity, under 3% by 2030 in its base case. The pressure is often local, not global.",
+    "sources": [
+      {
+        "title": "Energy demand from AI (IEA, Energy and AI)",
+        "url": "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai"
+      },
+      {
+        "title": "Constellation to restart Three Mile Island unit, powering Microsoft (World Nuclear News)",
+        "url": "https://www.world-nuclear-news.org/articles/constellation-to-restart-three-mile-island-unit-powering-microsoft"
+      },
+      {
+        "title": "Copper in the age of AI (S&P Global)",
+        "url": "https://www.spglobal.com/en/research-insights/special-reports/copper-in-the-age-of-ai"
+      }
+    ]
+  },
+  {
+    "id": "ageing-pensions-care-housing",
+    "title": "An ageing UK: pensions, care and housing",
+    "trigger": "People in the UK are living longer, and the population is getting older.",
+    "domains": [
+      "Everyday Life",
+      "Politics & Law",
+      "Money & Markets",
+      "Human Behaviour"
+    ],
+    "strength": "well-documented",
+    "steps": [
+      {
+        "step": 1,
+        "order": 1,
+        "domain": "Everyday Life",
+        "event": "The share of older people in the population rises.",
+        "mechanism": "Longer lives and lower birth rates shift the age balance.",
+        "say_it": "There are more older people compared with working-age people."
+      },
+      {
+        "step": 2,
+        "order": 2,
+        "domain": "Politics & Law",
+        "event": "State pension costs rise, and the triple lock adds to the pressure.",
+        "mechanism": "Promises made decades ago come due as more people claim them.",
+        "say_it": "Pension promises cost more as more people retire."
+      },
+      {
+        "step": 3,
+        "order": 2,
+        "domain": "Politics & Law",
+        "event": "Demand and costs for adult social care grow.",
+        "mechanism": "More older people need care, and councils carry much of the cost.",
+        "say_it": "More people need care, and councils have to pay for a lot of it."
+      },
+      {
+        "step": 4,
+        "order": 3,
+        "domain": "Money & Markets",
+        "event": "Pension funds and taxes must cover long-term promises.",
+        "mechanism": "Money saved and invested today pays for retirements tomorrow.",
+        "say_it": "Someone has to fund all this, through taxes or savings."
+      },
+      {
+        "step": 5,
+        "order": 3,
+        "domain": "Human Behaviour",
+        "event": "Older owners hold much housing wealth, and downsizing is slow.",
+        "mechanism": "Family homes are kept for comfort, family or costs, which affects supply for younger buyers.",
+        "say_it": "Older owners often stay put, which affects homes for younger buyers."
+      }
+    ],
+    "shared_models": [
+      "feedback-loops",
+      "second-order-thinking"
+    ],
+    "what_people_miss": "Ageing is slow and predictable, so the effects build over decades. Housing links are plausible but depend on tax, planning and personal choices.",
+    "sources": [
+      {
+        "title": "What do you need to know about the triple lock? (IFS)",
+        "url": "https://ifs.org.uk/articles/what-do-you-need-know-about-triple-lock"
+      },
+      {
+        "title": "Adult social care in England: what next? (IFS)",
+        "url": "https://ifs.org.uk/publications/adult-social-care-england-what-next"
+      },
+      {
+        "title": "As baby boomers age, housing demand faces a rising headwind (Harvard JCHS)",
+        "url": "https://www.jchs.harvard.edu/blog/baby-boomers-age-housing-demand-faces-rising-headwind"
+      }
+    ]
+  },
+  {
+    "id": "gas-fertiliser-food-2022",
+    "title": "Gas prices, fertiliser and the cost of food",
+    "trigger": "Natural gas prices surged in 2021–2022, then Russia invaded Ukraine.",
+    "domains": [
+      "Energy & Resources",
+      "History & Geopolitics",
+      "Supply Chains & Trade",
+      "Everyday Life"
+    ],
+    "strength": "well-documented",
+    "steps": [
+      {
+        "step": 1,
+        "order": 1,
+        "domain": "Energy & Resources",
+        "event": "Natural gas prices hit record highs.",
+        "mechanism": "Gas is both the fuel and the raw material for making nitrogen fertiliser.",
+        "say_it": "Gas got very expensive, and fertiliser is made from gas."
+      },
+      {
+        "step": 2,
+        "order": 2,
+        "domain": "Supply Chains & Trade",
+        "event": "Fertiliser makers like Yara cut ammonia output in Europe.",
+        "mechanism": "When gas costs more than the fertiliser sells for, plants shut down.",
+        "say_it": "Fertiliser factories cut back because gas cost too much."
+      },
+      {
+        "step": 3,
+        "order": 2,
+        "domain": "History & Geopolitics",
+        "event": "War and sanctions disrupted exports from Russia and Ukraine.",
+        "mechanism": "Both countries were major suppliers of fertiliser, grain or gas.",
+        "say_it": "The war also disrupted supplies from two big exporters."
+      },
+      {
+        "step": 4,
+        "order": 3,
+        "domain": "Everyday Life",
+        "event": "Higher fertiliser costs raised farm costs and food prices.",
+        "mechanism": "Fertiliser feeds crops, so its price flows into food.",
+        "say_it": "Dearer fertiliser meant dearer food."
+      }
+    ],
+    "shared_models": [
+      "bottlenecks-and-chokepoints",
+      "second-order-thinking",
+      "feedback-loops"
+    ],
+    "what_people_miss": "Food prices were already high before the invasion. Droughts and supply chain problems added to it, so gas was one driver among several.",
+    "sources": [
+      {
+        "title": "2022–2023 global food crises (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/2022%E2%80%932023_global_food_crises"
+      },
+      {
+        "title": "Yara curtails fertilizer output as gas prices surge (CNN)",
+        "url": "https://www.cnn.com/2022/03/09/business/food-costs-fertilizer-yara"
+      }
+    ]
+  },
+  {
+    "id": "ukraine-black-sea-grain",
+    "title": "The Black Sea grain squeeze",
+    "trigger": "Russia's invasion of Ukraine in February 2022 halted sea shipments of Ukrainian grain.",
+    "domains": [
+      "History & Geopolitics",
+      "Supply Chains & Trade",
+      "Politics & Law",
+      "Everyday Life"
+    ],
+    "strength": "well-documented",
+    "steps": [
+      {
+        "step": 1,
+        "order": 1,
+        "domain": "History & Geopolitics",
+        "event": "War stopped grain ships leaving Ukrainian ports.",
+        "mechanism": "Ukraine was a leading grain exporter, shipping mostly by sea.",
+        "say_it": "The war trapped grain in Ukraine's ports."
+      },
+      {
+        "step": 2,
+        "order": 2,
+        "domain": "Supply Chains & Trade",
+        "event": "World food prices jumped in early 2022.",
+        "mechanism": "Losing a big exporter tightens supply for everyone.",
+        "say_it": "Less grain on the market pushed food prices up."
+      },
+      {
+        "step": 3,
+        "order": 2,
+        "domain": "Everyday Life",
+        "event": "Lower-income countries that import grain were hit hardest.",
+        "mechanism": "Countries that buy most of their grain feel price rises most.",
+        "say_it": "Poorer countries that import grain felt it most."
+      },
+      {
+        "step": 4,
+        "order": 3,
+        "domain": "Politics & Law",
+        "event": "The Black Sea Grain Initiative reopened some exports in July 2022.",
+        "mechanism": "A deal brokered by Turkey and the UN created safe shipping routes.",
+        "say_it": "A deal got some grain moving again."
+      }
+    ],
+    "shared_models": [
+      "bottlenecks-and-chokepoints",
+      "second-order-thinking",
+      "unintended-consequences"
+    ],
+    "what_people_miss": "Grain prices eased later in 2022. The spike was real, but prices didn't stay at the peak.",
+    "sources": [
+      {
+        "title": "Black Sea Grain Initiative (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Black_Sea_Grain_Initiative"
+      },
+      {
+        "title": "2022–2023 global food crises (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/2022%E2%80%932023_global_food_crises"
+      }
+    ]
+  },
+  {
+    "id": "haber-bosch-population",
+    "title": "Haber-Bosch: from explosives to feeding half the world",
+    "trigger": "In the early 1900s chemists learned to pull nitrogen from the air to make ammonia.",
+    "domains": [
+      "Science & Nature",
+      "History & Geopolitics",
+      "Energy & Resources",
+      "Everyday Life"
+    ],
+    "strength": "well-documented",
+    "steps": [
+      {
+        "step": 1,
+        "order": 1,
+        "domain": "Science & Nature",
+        "event": "The Haber-Bosch process makes ammonia from air and hydrogen.",
+        "mechanism": "It turns nitrogen in the air into a form plants can use.",
+        "say_it": "Scientists found a way to make fertiliser out of thin air."
+      },
+      {
+        "step": 2,
+        "order": 2,
+        "domain": "History & Geopolitics",
+        "event": "In World War I, Germany used it to make explosives.",
+        "mechanism": "A blocked supply of imported nitrates pushed the process into weapons.",
+        "say_it": "At first, it helped Germany make explosives during the war."
+      },
+      {
+        "step": 3,
+        "order": 2,
+        "domain": "Everyday Life",
+        "event": "Synthetic fertiliser later boosted crop yields.",
+        "mechanism": "More nitrogen means more food from the same land.",
+        "say_it": "Later, it helped farmers grow much more food."
+      },
+      {
+        "step": 4,
+        "order": 3,
+        "domain": "Science & Nature",
+        "event": "Estimates suggest synthetic nitrogen fertiliser now supports about half the world's population.",
+        "mechanism": "Food supply and population grew together.",
+        "say_it": "Roughly half of us are fed thanks to this fertiliser."
+      },
+      {
+        "step": 5,
+        "order": 3,
+        "domain": "Energy & Resources",
+        "event": "Making ammonia needs lots of energy, mostly from natural gas.",
+        "mechanism": "Food production becomes tied to fossil fuel prices.",
+        "say_it": "But it runs on gas, so food depends on energy prices."
+      }
+    ],
+    "shared_models": [
+      "unintended-consequences",
+      "path-dependence",
+      "second-order-thinking"
+    ],
+    "what_people_miss": "The 'half the population' figure is an estimate from models, not a count. And the same process has downsides, like fertiliser run-off.",
+    "sources": [
+      {
+        "title": "How many people does synthetic fertilizer feed? (Our World in Data)",
+        "url": "https://ourworldindata.org/how-many-people-does-synthetic-fertilizer-feed"
+      },
+      {
+        "title": "Haber–Bosch process (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Haber%E2%80%93Bosch_process"
+      }
+    ]
+  },
+  {
+    "id": "oil-shock-1973-fuel-economy",
+    "title": "The 1973 oil shock and more efficient cars",
+    "trigger": "In October 1973 Arab oil producers cut supply and embargoed countries that backed Israel.",
+    "domains": [
+      "History & Geopolitics",
+      "Energy & Resources",
+      "Politics & Law",
+      "Tech & AI",
+      "Money & Markets"
+    ],
+    "strength": "well-documented",
+    "steps": [
+      {
+        "step": 1,
+        "order": 1,
+        "domain": "History & Geopolitics",
+        "event": "OAPEC announced an oil embargo during the Yom Kippur War.",
+        "mechanism": "A political conflict was used as leverage over energy supply.",
+        "say_it": "Oil producers used oil as a political weapon."
+      },
+      {
+        "step": 2,
+        "order": 2,
+        "domain": "Energy & Resources",
+        "event": "Oil prices roughly quadrupled.",
+        "mechanism": "Supply cuts hit demand that couldn't quickly switch.",
+        "say_it": "The price of oil shot up about four times."
+      },
+      {
+        "step": 3,
+        "order": 2,
+        "domain": "Money & Markets",
+        "event": "Inflation and recession hit together, later called stagflation.",
+        "mechanism": "Costlier energy raises prices while slowing the economy.",
+        "say_it": "Prices rose and the economy slowed at the same time."
+      },
+      {
+        "step": 4,
+        "order": 3,
+        "domain": "Politics & Law",
+        "event": "The US passed fuel economy standards (CAFE) in 1975.",
+        "mechanism": "Governments responded by requiring carmakers to use less fuel.",
+        "say_it": "The US made carmakers build more fuel-efficient cars."
+      },
+      {
+        "step": 5,
+        "order": 3,
+        "domain": "Tech & AI",
+        "event": "Carmakers redesigned engines and cars to meet the new rules.",
+        "mechanism": "Regulation pushed engineering in a new direction.",
+        "say_it": "Car design changed to save fuel."
+      }
+    ],
+    "shared_models": [
+      "unintended-consequences",
+      "second-order-thinking",
+      "feedback-loops"
+    ],
+    "what_people_miss": "Efficiency rules can have a rebound effect: cheaper driving per mile can lead to more driving (Jevons paradox). Evidence on how big that is varies.",
+    "sources": [
+      {
+        "title": "Oil Shock of 1973–74 (Federal Reserve History)",
+        "url": "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74"
+      },
+      {
+        "title": "1973 oil crisis (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/1973_oil_crisis"
+      },
+      {
+        "title": "Corporate average fuel economy (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Corporate_average_fuel_economy"
+      }
+    ]
+  },
+  {
+    "id": "containerisation-global-trade",
+    "title": "The shipping container remade world trade",
+    "trigger": "In the 1950s trucker Malcolm McLean started shipping goods in standard metal boxes.",
+    "domains": [
+      "Tech & AI",
+      "Supply Chains & Trade",
+      "Human Behaviour",
+      "Money & Markets"
+    ],
+    "strength": "well-documented",
+    "steps": [
+      {
+        "step": 1,
+        "order": 1,
+        "domain": "Tech & AI",
+        "event": "Standard containers could move between ship, train and truck unopened.",
+        "mechanism": "One standard box removes repeated loading and unloading.",
+        "say_it": "One standard box could go from ship to train to truck without being opened."
+      },
+      {
+        "step": 2,
+        "order": 2,
+        "domain": "Supply Chains & Trade",
+        "event": "Loading costs and port time fell sharply.",
+        "mechanism": "Machines replaced much of the manual handling of cargo.",
+        "say_it": "Shipping goods got much cheaper and faster."
+      },
+      {
+        "step": 3,
+        "order": 2,
+        "domain": "Human Behaviour",
+        "event": "Thousands of dock workers lost traditional jobs.",
+        "mechanism": "Efficiency gains shift work away from the people who did it by hand.",
+        "say_it": "Dockers lost a lot of the work they used to do."
+      },
+      {
+        "step": 4,
+        "order": 3,
+        "domain": "Money & Markets",
+        "event": "Cheap transport made it easier to manufacture far from customers.",
+        "mechanism": "When shipping is cheap, where things are made matters less.",
+        "say_it": "When shipping is cheap, factories can be anywhere."
+      },
+      {
+        "step": 5,
+        "order": 3,
+        "domain": "Supply Chains & Trade",
+        "event": "Global supply chains and mass consumer goods expanded.",
+        "mechanism": "Low transport costs support trade across continents.",
+        "say_it": "That's part of how global supply chains grew."
+      }
+    ],
+    "shared_models": [
+      "comparative-advantage",
+      "unintended-consequences",
+      "path-dependence"
+    ],
+    "what_people_miss": "The container mattered hugely, but trade deals, falling tariffs and new factories mattered too. Don't credit the box alone.",
+    "sources": [
+      {
+        "title": "Containerization (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Containerization"
+      },
+      {
+        "title": "The unexpected history of the shipping container (Royal Museums Greenwich)",
+        "url": "https://www.rmg.co.uk/stories/ocean/unexpected-history-shipping-container"
+      },
+      {
+        "title": "The Box: How the Shipping Container Made the World Smaller and the World Economy Bigger (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/The_Box_(Levinson_book)"
+      }
+    ]
+  },
+  {
+    "id": "glp1-food-airlines-insurers",
+    "title": "Weight-loss drugs ripple beyond the pharmacy",
+    "trigger": "GLP-1 drugs like Ozempic and Wegovy became widely used for weight loss.",
+    "domains": [
+      "Science & Nature",
+      "Human Behaviour",
+      "Money & Markets",
+      "Everyday Life"
+    ],
+    "strength": "mixed-evidence",
+    "steps": [
+      {
+        "step": 1,
+        "order": 1,
+        "domain": "Science & Nature",
+        "event": "GLP-1 drugs reduce appetite.",
+        "mechanism": "They act on signals that control hunger and fullness.",
+        "say_it": "These drugs make people feel less hungry."
+      },
+      {
+        "step": 2,
+        "order": 2,
+        "domain": "Human Behaviour",
+        "event": "Households with a GLP-1 user cut grocery spending.",
+        "mechanism": "A 2024 Cornell study found about a 5% drop, biggest for snacks.",
+        "say_it": "People on these drugs bought less food, especially snacks."
+      },
+      {
+        "step": 3,
+        "order": 3,
+        "domain": "Money & Markets",
+        "event": "Food companies adjust products, portions and marketing.",
+        "mechanism": "A shift in demand pushes firms to change what they sell.",
+        "say_it": "Snack companies are rethinking what they sell."
+      },
+      {
+        "step": 4,
+        "order": 3,
+        "domain": "Everyday Life",
+        "event": "Analysts speculate lighter passengers could save airlines fuel.",
+        "mechanism": "Lighter planes burn less fuel, but this is a projection, not a measured result.",
+        "say_it": "Some analysts think lighter passengers could save airlines fuel."
+      },
+      {
+        "step": 5,
+        "order": 3,
+        "domain": "Money & Markets",
+        "event": "Insurers and Medicaid programmes wrestle with the cost of coverage.",
+        "mechanism": "Expensive drugs used by many people strain health budgets.",
+        "say_it": "Insurers are deciding who pays for these pricey drugs."
+      }
+    ],
+    "shared_models": [
+      "second-order-thinking",
+      "unintended-consequences",
+      "emergence"
+    ],
+    "what_people_miss": "Many 'GLP-1 economy' claims are analyst forecasts. The grocery spending drop is better evidenced than the airline fuel savings.",
+    "sources": [
+      {
+        "title": "How GLP-1s like Wegovy and Zepbound are reshaping the economy (CNBC)",
+        "url": "https://www.cnbc.com/2025/08/26/how-glp-1s-wegovy-zepbound-are-reshaping-the-economy.html"
+      },
+      {
+        "title": "Weight loss drugs, GLP-1s and airlines' fuel costs (CBS News)",
+        "url": "https://www.cbsnews.com/news/weight-loss-drugs-glp1s-airlines-fuel-costs/"
+      },
+      {
+        "title": "Medicaid coverage of and spending on GLP-1s (KFF)",
+        "url": "https://www.kff.org/medicaid/medicaid-coverage-of-and-spending-on-glp-1s/"
+      }
+    ]
+  },
+  {
+    "id": "china-rare-earth-magnets",
+    "title": "Rare earth magnets: a tiny part with big leverage",
+    "trigger": "In April 2025 China announced export restrictions on heavy rare earths and permanent magnets.",
+    "domains": [
+      "History & Geopolitics",
+      "Supply Chains & Trade",
+      "Tech & AI",
+      "Politics & Law"
+    ],
+    "strength": "well-documented",
+    "steps": [
+      {
+        "step": 1,
+        "order": 1,
+        "domain": "History & Geopolitics",
+        "event": "China restricted exports of heavy rare earths and magnets.",
+        "mechanism": "Export licences give a supplier leverage over buyers.",
+        "say_it": "China put controls on the magnets lots of industries need."
+      },
+      {
+        "step": 2,
+        "order": 2,
+        "domain": "Supply Chains & Trade",
+        "event": "Carmakers and other manufacturers faced supply disruption.",
+        "mechanism": "Magnets are small but essential parts in motors and electronics.",
+        "say_it": "Tiny magnets can stop a whole car factory."
+      },
+      {
+        "step": 3,
+        "order": 2,
+        "domain": "Tech & AI",
+        "event": "Defence and semiconductor supply chains were also exposed.",
+        "mechanism": "Many high-tech products share the same upstream materials.",
+        "say_it": "Defence and chip supply chains felt it too."
+      },
+      {
+        "step": 4,
+        "order": 3,
+        "domain": "Politics & Law",
+        "event": "The US and allies pushed to build mines and magnet plants outside China.",
+        "mechanism": "Dependence on one supplier drives costly efforts to diversify.",
+        "say_it": "Other countries started trying to make magnets themselves."
+      }
+    ],
+    "shared_models": [
+      "bottlenecks-and-chokepoints",
+      "path-dependence",
+      "second-order-thinking"
+    ],
+    "what_people_miss": "Building a full mine-to-magnet chain takes years. Exports resumed, but flows stayed uneven.",
+    "sources": [
+      {
+        "title": "Rare earth export restrictions, one year later (CSIS)",
+        "url": "https://www.csis.org/analysis/rare-earth-export-restrictions-one-year-later"
+      }
+    ]
+  },
+  {
+    "id": "refrigeration-cold-chain",
+    "title": "Refrigeration changed what we eat and where",
+    "trigger": "Mechanical refrigeration and refrigerated transport spread from the 1800s.",
+    "domains": [
+      "Tech & AI",
+      "Supply Chains & Trade",
+      "Everyday Life",
+      "Science & Nature"
+    ],
+    "strength": "mixed-evidence",
+    "steps": [
+      {
+        "step": 1,
+        "order": 1,
+        "domain": "Tech & AI",
+        "event": "Machines could keep food cold without cutting ice.",
+        "mechanism": "Cooling slows the microbes that spoil food.",
+        "say_it": "Machines made it possible to keep food cold anywhere."
+      },
+      {
+        "step": 2,
+        "order": 2,
+        "domain": "Supply Chains & Trade",
+        "event": "Meat, fruit and dairy could travel long distances.",
+        "mechanism": "A cold chain links farms to faraway cities and countries.",
+        "say_it": "Food could travel much further without going off."
+      },
+      {
+        "step": 3,
+        "order": 3,
+        "domain": "Everyday Life",
+        "event": "Diets widened to include fresh and frozen foods year-round.",
+        "mechanism": "Season and distance matter less for what people can eat.",
+        "say_it": "People could eat fresh food whatever the season."
+      },
+      {
+        "step": 4,
+        "order": 3,
+        "domain": "Science & Nature",
+        "event": "Cold chains use a lot of energy and refrigerants.",
+        "mechanism": "Keeping food cold has its own energy and climate costs.",
+        "say_it": "But keeping everything cold uses energy."
+      }
+    ],
+    "shared_models": [
+      "unintended-consequences",
+      "path-dependence",
+      "second-order-thinking"
+    ],
+    "what_people_miss": "Refrigeration worked alongside railways, ships and better packaging. It's hard to separate its effect from theirs.",
+    "sources": [
+      {
+        "title": "Refrigeration (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Refrigeration"
+      },
+      {
+        "title": "Not just a cool convenience: how electric refrigeration shaped the cold chain (Smithsonian)",
+        "url": "https://www.americanhistory.si.edu/explore/stories/not-just-cool-convenience-how-electric-refrigeration-shaped-cold-chain"
+      }
+    ]
+  },
+  {
+    "id": "railway-mania-bubble",
+    "title": "Britain's Railway Mania: a bubble that left real tracks",
+    "trigger": "In the 1840s British investors rushed into railway shares.",
+    "domains": [
+      "Money & Markets",
+      "History & Geopolitics",
+      "Tech & AI",
+      "Human Behaviour",
+      "Politics & Law"
+    ],
+    "strength": "well-documented",
+    "steps": [
+      {
+        "step": 1,
+        "order": 1,
+        "domain": "Tech & AI",
+        "event": "Early railways proved fast and profitable.",
+        "mechanism": "A real breakthrough attracts hopeful investors.",
+        "say_it": "Railways were a real breakthrough, and people saw money in them."
+      },
+      {
+        "step": 2,
+        "order": 2,
+        "domain": "Human Behaviour",
+        "event": "Speculators piled in, pushing share prices higher.",
+        "mechanism": "Rising prices draw in more buyers: a reinforcing loop.",
+        "say_it": "Prices went up, so more people bought, so prices went up more."
+      },
+      {
+        "step": 3,
+        "order": 2,
+        "domain": "Politics & Law",
+        "event": "Parliament passed hundreds of acts for new railway companies.",
+        "mechanism": "Easy approval let many schemes launch, some fraudulent.",
+        "say_it": "Parliament approved loads of new railway schemes."
+      },
+      {
+        "step": 4,
+        "order": 3,
+        "domain": "Money & Markets",
+        "event": "The bubble collapsed, and many modest families lost savings.",
+        "mechanism": "When confidence breaks, the loop runs in reverse.",
+        "say_it": "Then it crashed, and lots of ordinary families lost money."
+      },
+      {
+        "step": 5,
+        "order": 3,
+        "domain": "History & Geopolitics",
+        "event": "Many lines were still built and later became useful.",
+        "mechanism": "A bubble can leave behind real infrastructure.",
+        "say_it": "But a lot of track got built, and it lasted."
+      }
+    ],
+    "shared_models": [
+      "feedback-loops",
+      "tipping-points",
+      "emergence"
+    ],
+    "what_people_miss": "Not every bubble leaves something useful. The lesson is to separate the real technology from the price frenzy.",
+    "sources": [
+      {
+        "title": "Railway Mania (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Railway_Mania"
+      }
+    ]
+  },
+  {
+    "id": "gps-hidden-timing",
+    "title": "GPS does more than tell you where you are",
+    "trigger": "GPS satellites send very precise time signals as well asposition.",
+    "domains": [
+      "Tech & AI",
+      "Money & Markets",
+      "Energy & Resources",
+      "Everyday Life"
+    ],
+    "strength": "well-documented",
+    "steps": [
+      {
+        "step": 1,
+        "order": 1,
+        "domain": "Tech & AI",
+        "event": "GPS satellites broadcast precise timing signals.",
+        "mechanism": "Working out position depends on very accurate clocks.",
+        "say_it": "GPS works by timing signals really precisely."
+      },
+      {
+        "step": 2,
+        "order": 2,
+        "domain": "Money & Markets",
+        "event": "Banks use GPS time to timestamp financial transactions.",
+        "mechanism": "Many systems need a shared, accurate clock.",
+        "say_it": "Banks use GPS to timestamp transactions."
+      },
+      {
+        "step": 3,
+        "order": 2,
+        "domain": "Energy & Resources",
+        "event": "Power grids and telecoms also rely on precise timing.",
+        "mechanism": "Synchronised timing keeps networks coordinated.",
+        "say_it": "Power grids and phone networks rely on that timing too."
+      },
+      {
+        "step": 4,
+        "order": 3,
+        "domain": "Everyday Life",
+        "event": "Jamming or spoofing could disrupt services people don't link to GPS.",
+        "mechanism": "A hidden dependency becomes a shared point of failure.",
+        "say_it": "If GPS went down, things you wouldn't expect could break."
+      }
+    ],
+    "shared_models": [
+      "bottlenecks-and-chokepoints",
+      "unintended-consequences",
+      "network-effects"
+    ],
+    "what_people_miss": "Many systems have backup timing. The risk is real, but it's about resilience, not instant collapse.",
+    "sources": [
+      {
+        "title": "GPS and financial institutions (GPS.gov)",
+        "url": "https://www.gps.gov/gps-and-financial-institutions"
+      },
+      {
+        "title": "Positioning, Navigation, and Timing (CISA)",
+        "url": "https://www.cisa.gov/topics/risk-management/positioning-navigation-and-timing"
+      }
+    ]
+  },
+  {
+    "id": "social-media-attention-ads",
+    "title": "Social media, attention and advertising money",
+    "trigger": "Social platforms earn most of their money from advertising.",
+    "domains": [
+      "Tech & AI",
+      "Money & Markets",
+      "Human Behaviour",
+      "Politics & Law"
+    ],
+    "strength": "mixed-evidence",
+    "steps": [
+      {
+        "step": 1,
+        "order": 1,
+        "domain": "Money & Markets",
+        "event": "Platforms sell ads, so time spent is valuable.",
+        "mechanism": "More attention means more chances to show ads.",
+        "say_it": "Platforms make money from ads, so your time is worth money to them."
+      },
+      {
+        "step": 2,
+        "order": 2,
+        "domain": "Tech & AI",
+        "event": "Recommendation algorithms promote engaging content.",
+        "mechanism": "Engagement keeps people scrolling, which serves the ad model.",
+        "say_it": "The apps push whatever keeps you scrolling."
+      },
+      {
+        "step": 3,
+        "order": 2,
+        "domain": "Human Behaviour",
+        "event": "Users, including teens, spend a lot of time on these apps.",
+        "mechanism": "Design and habits reinforce each other.",
+        "say_it": "People, including teenagers, spend hours on them."
+      },
+      {
+        "step": 4,
+        "order": 3,
+        "domain": "Money & Markets",
+        "event": "Researchers estimated nearly $11 billion in US ad revenue from users under 18 in 2022.",
+        "mechanism": "Young users are a measurable part of the ad business.",
+        "say_it": "Teen users bring in billions in ad money."
+      },
+      {
+        "step": 5,
+        "order": 3,
+        "domain": "Politics & Law",
+        "event": "Governments debate age limits and design rules.",
+        "mechanism": "Concerns about harm lead to calls for regulation.",
+        "say_it": "Governments are arguing about rules for kids on social media."
+      }
+    ],
+    "shared_models": [
+      "feedback-loops",
+      "goodharts-law"
+    ],
+    "what_people_miss": "Evidence on social media and teen mental health is mixed. Studies find positive, negative and no effects, so avoid saying it 'causes' harm.",
+    "sources": [
+      {
+        "title": "Social media platforms make $11B in ad revenue from U.S. teens (Harvard Gazette)",
+        "url": "https://news.harvard.edu/gazette/story/2024/01/social-media-platforms-make-11b-in-ad-revenue-from-u-s-teens/"
+      },
+      {
+        "title": "Social media and teenagers: what does the evidence say? (Medical Xpress)",
+        "url": "https://medicalxpress.com/news/2026-06-social-media-teenagers-evidence.html"
+      }
+    ]
+  },
+  {
+    "id": "brexit-uk-eu-trade",
+    "title": "Brexit, trade friction and UK-EU goods",
+    "trigger": "The UK left the EU single market and customs union at the end of 2020.",
+    "domains": [
+      "Politics & Law",
+      "Supply Chains & Trade",
+      "Money & Markets",
+      "Everyday Life"
+    ],
+    "strength": "mixed-evidence",
+    "steps": [
+      {
+        "step": 1,
+        "order": 1,
+        "domain": "Politics & Law",
+        "event": "New customs checks, rules and paperwork applied to UK-EU trade.",
+        "mechanism": "Leaving shared rules adds friction at the border.",
+        "say_it": "Trading with the EU got more paperwork and checks."
+      },
+      {
+        "step": 2,
+        "order": 2,
+        "domain": "Supply Chains & Trade",
+        "event": "One study found UK goods exports and imports with the EU fell after 2021.",
+        "mechanism": "Extra costs hit smaller traders hardest, cutting the variety of goods exported.",
+        "say_it": "Trade in goods with the EU dropped, especially for smaller firms."
+      },
+      {
+        "step": 3,
+        "order": 3,
+        "domain": "Money & Markets",
+        "event": "Firms faced higher costs and some changed suppliers.",
+        "mechanism": "Friction acts like a hidden tax on cross-border trade.",
+        "say_it": "Some businesses changed how and where they trade."
+      },
+      {
+        "step": 4,
+        "order": 3,
+        "domain": "Everyday Life",
+        "event": "Effects can show up in prices and choice, alongside other shocks.",
+        "mechanism": "Trade costs pass through partly, mixed with Covid and energy shocks.",
+        "say_it": "Shoppers may feel it, but it's hard to separate from other shocks."
+      }
+    ],
+    "shared_models": [
+      "comparative-advantage",
+      "feedback-loops",
+      "unintended-consequences"
+    ],
+    "what_people_miss": "Estimates vary by method and are compared against a modelled 'no Brexit' path. Covid and the energy crisis happened at the same time.",
+    "sources": [
+      {
+        "title": "Unbound: UK trade post-Brexit (The Productivity Institute)",
+        "url": "https://www.productivity.ac.uk/research/unbound-uk-trade-post-brexit/"
+      },
+      {
+        "title": "Statistics on UK-EU trade (House of Commons Library)",
+        "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-7851/"
+      }
+    ]
+  },
+  {
+    "id": "lithium-boom-bust",
+    "title": "Lithium: EV demand, boom and bust",
+    "trigger": "Growing electric vehicle sales pushed up demand for lithium batteries.",
+    "domains": [
+      "Tech & AI",
+      "Energy & Resources",
+      "Money & Markets",
+      "Supply Chains & Trade"
+    ],
+    "strength": "well-documented",
+    "steps": [
+      {
+        "step": 1,
+        "order": 1,
+        "domain": "Tech & AI",
+        "event": "EV and battery demand grew quickly.",
+        "mechanism": "A new technology creates demand for the materials it needs.",
+        "say_it": "Electric cars need batteries, and batteries need lithium."
+      },
+      {
+        "step": 2,
+        "order": 2,
+        "domain": "Money & Markets",
+        "event": "Lithium prices surged.",
+        "mechanism": "Supply can't grow quickly, so prices jump when demand rises.",
+        "say_it": "Lithium prices shot up."
+      },
+      {
+        "step": 3,
+        "order": 2,
+        "domain": "Energy & Resources",
+        "event": "High prices encouraged miners to expand supply.",
+        "mechanism": "Price signals bring new mines and projects.",
+        "say_it": "High prices got miners digging and building more."
+      },
+      {
+        "step": 4,
+        "order": 3,
+        "domain": "Supply Chains & Trade",
+        "event": "New supply arrived as demand growth slowed, and prices fell.",
+        "mechanism": "Mines take years to build, so supply arrives late: a delayed balancing loop.",
+        "say_it": "By the time new supply arrived, prices had crashed."
+      },
+      {
+        "step": 5,
+        "order": 3,
+        "domain": "Money & Markets",
+        "event": "Producers cut output and delayed expansions.",
+        "mechanism": "Low prices push supply back down, setting up the next cycle.",
+        "say_it": "Miners cut back, which can set up the next price rise."
+      }
+    ],
+    "shared_models": [
+      "feedback-loops",
+      "tipping-points"
+    ],
+    "what_people_miss": "Boom-bust cycles are normal for commodities. A price crash doesn't mean EV demand has collapsed.",
+    "sources": [
+      {
+        "title": "After another boom and bust, where next for lithium? (MINING.COM)",
+        "url": "https://www.mining.com/web/column-after-another-boom-and-bust-where-next-for-lithium/"
+      }
+    ]
+  }
+]

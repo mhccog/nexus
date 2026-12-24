@@ -1,0 +1,180 @@
+{
+ "intro_point": "pick a spark, follow the ripples outward, then look for loops, bottlenecks, payers, shared patterns and delays.",
+ "intro_line": "Use this on any story, headline or question. It works on a phone in a few minutes.",
+ "steps": [
+  {
+   "n": 1,
+   "title": "Follow the ripples: first, second and third order",
+   "point": "the first effect is obvious. The interesting stuff is what happens next.",
+   "bullets": [
+    "**First order:** the direct effect. A ship gets stuck, so the canal closes.",
+    "**Second order:** the effect of that effect. Ships reroute, so freight costs rise.",
+    "**Third order:** further out still. Higher freight costs squeeze importers, then shop prices.",
+    "Ask \"and then what?\" at least three times. That's **second-order thinking** pushed one step further."
+   ],
+   "watch_out": "each step out is less certain. Label far-off links as \"likely\" or \"possible\", not fact.",
+   "say_better": {
+    "quick": "and then what happens",
+    "clearer": "If freight costs rise, what happens next to importers, and then to shop prices?",
+    "why": "Name the specific thing. Naming each link makes the chain easy to check."
+   }
+  },
+  {
+   "n": 2,
+   "title": "Find the feedback loops",
+   "point": "sometimes the effect circles back and changes the cause.",
+   "bullets": [
+    "**Reinforcing loop:** more leads to more. Panic selling pushes prices down, which causes more panic.",
+    "**Balancing loop:** the system pushes back. High prices bring new supply, which pushes prices down.",
+    "Reinforcing loops can run away. Balancing loops keep things steady, but delays can make them overshoot.",
+    "Example: in the 2022 UK pension crisis, funds sold bonds to raise cash, which pushed prices down, which forced more selling."
+   ],
+   "watch_out": null,
+   "say_better": {
+    "quick": "it just keeps getting worse",
+    "clearer": "This looks like a reinforcing loop: each fall triggers more selling, which causes the next fall.",
+    "why": "Use the sharper term. \"Reinforcing loop\" says exactly what kind of spiral it is."
+   }
+  },
+  {
+   "n": 3,
+   "title": "Spot the bottlenecks and chokepoints",
+   "point": "a system moves only as fast as its narrowest point.",
+   "bullets": [
+    "A **bottleneck** is the step that limits the whole flow, like one missing chip stopping a car.",
+    "A **chokepoint** is a bottleneck in space, like the Suez Canal, the Strait of Hormuz or Taiwan's chip factories.",
+    "Ask: what does everything have to pass through? Who controls it?",
+    "When a chokepoint breaks, small things cause big ripples."
+   ],
+   "watch_out": null,
+   "say_better": {
+    "quick": "why does one thing stop everything",
+    "clearer": "What's the bottleneck here, the one part everything depends on?",
+    "why": "Use the sharper term. \"Bottleneck\" points straight at the limit."
+   }
+  },
+  {
+   "n": 4,
+   "title": "Follow the incentives and find the hidden payers",
+   "point": "people and firms respond to what they're rewarded for, and someone always pays.",
+   "bullets": [
+    "Ask: who benefits, who pays, and who decides?",
+    "Look for **hidden payers**: costs pushed onto customers, taxpayers, workers or the future.",
+    "Incentives can clash with goals. If a target is rewarded, people may game the target (see Goodhart's law).",
+    "Example: social platforms earn from ads, so they reward content that holds attention."
+   ],
+   "watch_out": null,
+   "say_better": {
+    "quick": "who's making money from this",
+    "clearer": "Who benefits from this, who pays for it, and is the payer hidden?",
+    "why": "Finish the \"so\". Splitting it into three questions gets a fuller answer."
+   }
+  },
+  {
+   "n": 5,
+   "title": "Look for shared underlying mechanisms",
+   "point": "very different fields often run on the same pattern.",
+   "bullets": [
+    "A **shared mechanism** across fields is called an **isomorphism**: same shape, different setting.",
+    "A bank run, a viral video and a traffic jam can all be reinforcing loops.",
+    "A canal, a chip factory and a rare earth supply can all be chokepoints.",
+    "Spotting the shared pattern lets you reuse lessons from one field in another."
+   ],
+   "watch_out": null,
+   "say_better": {
+    "quick": "it's like the same thing but different",
+    "clearer": "These look different, but they share the same mechanism: both are chokepoints with no quick alternative.",
+    "why": "Clean contrast. \"Different, but the same mechanism\" makes the link precise."
+   }
+  },
+  {
+   "n": 6,
+   "title": "Check the lag times and side effects",
+   "point": "effects often arrive late, and fixes often bring surprises.",
+   "bullets": [
+    "A **lag** is a delay between cause and effect. Fixed-rate mortgages hide rate rises until the deal ends.",
+    "Mines, power lines and chip plants take years to build, so supply reacts late.",
+    "**Unintended consequences** are side effects nobody planned, like efficiency gains leading to more use.",
+    "Ask: when will this show up, and what could go wrong that nobody expects?"
+   ],
+   "watch_out": null,
+   "say_better": {
+    "quick": "why hasn't it happened yet",
+    "clearer": "Is there a lag here, so the effect shows up months later rather than now?",
+    "why": "Honest hedging. \"Is there\" asks without assuming."
+   }
+  }
+ ],
+ "cheat": {
+  "point": "six quick questions, one per step.",
+  "items": [
+   "**Ripples:** what happens next, and after that?",
+   "**Loops:** does the effect circle back? Does it amplify or calm things?",
+   "**Bottlenecks:** what does everything pass through?",
+   "**Incentives:** who benefits, who pays, and who's hidden?",
+   "**Shared pattern:** where else have I seen this shape?",
+   "**Lags and side effects:** when will it show up, and what could backfire?"
+  ],
+  "what_to_do": "try it on one news story today, and write one line per question."
+ },
+ "words": [
+  {
+   "term": "First-order effect",
+   "meaning": "the direct result.",
+   "say": "The first-order effect is higher fuel prices."
+  },
+  {
+   "term": "Second-order effect",
+   "meaning": "the result of the result.",
+   "say": "The second-order effect is people driving less."
+  },
+  {
+   "term": "Reinforcing loop",
+   "meaning": "a cycle that amplifies change.",
+   "say": "It's a reinforcing loop, so it speeds up."
+  },
+  {
+   "term": "Balancing loop",
+   "meaning": "a cycle that resists change.",
+   "say": "A balancing loop pulls it back to normal."
+  },
+  {
+   "term": "Chokepoint",
+   "meaning": "a narrow point everything must pass.",
+   "say": "The canal is a chokepoint for trade."
+  },
+  {
+   "term": "Incentive",
+   "meaning": "what rewards or pushes a behaviour.",
+   "say": "Follow the incentives and you'll see why."
+  },
+  {
+   "term": "Isomorphism",
+   "meaning": "the same pattern in different fields.",
+   "say": "It's an isomorphism: same shape, different field."
+  },
+  {
+   "term": "Lag",
+   "meaning": "a delay between cause and effect.",
+   "say": "There's a lag, so we'll see it next year."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Donella Meadows, Leverage Points: Places to Intervene in a System",
+   "url": "https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/"
+  },
+  {
+   "title": "Donella Meadows Institute",
+   "url": "https://donellameadows.org/"
+  },
+  {
+   "title": "The Systems Thinker (causal loops and archetypes)",
+   "url": "https://thesystemsthinker.com/"
+  },
+  {
+   "title": "Nicky Case, Loopy (play with feedback loops)",
+   "url": "https://ncase.me/loopy/"
+  }
+ ]
+}

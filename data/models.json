@@ -1,0 +1,281 @@
+{
+ "models": [
+  {
+   "id": "feedback-loops",
+   "name": "Feedback loops",
+   "point": "in a loop, the result circles back and changes the cause.",
+   "how": "A loop is reinforcing when change amplifies itself, like more users attracting more users. It's balancing when the system pushes back, like a thermostat switching off the heating.",
+   "example": "In the 2022 UK pension crisis, funds sold government bonds to raise cash. That pushed prices down, which forced more selling.",
+   "say_better": {
+    "quick": "it's feeding on itself",
+    "clearer": "It looks like a reinforcing loop: each sale pushed prices lower, which triggered more sales.",
+    "why": "Use the sharper term and name the mechanism."
+   },
+   "source": {
+    "title": "The UK LDI crisis (Federal Reserve Bank of Chicago)",
+    "url": "https://www.chicagofed.org/publications/chicago-fed-letter/2023/480"
+   }
+  },
+  {
+   "id": "second-order-thinking",
+   "name": "Second-order thinking",
+   "point": "don't stop at the first effect. Ask what happens next.",
+   "how": "Every action has knock-on effects. First-order thinking sees the direct result. Second-order thinking follows the ripples into other places and later times.",
+   "example": "Red Sea attacks pushed ships round Africa. That raised freight costs, which put pressure on import and shop prices.",
+   "say_better": {
+    "quick": "and then what",
+    "clearer": "If shipping costs rise, what's the second-order effect on importers and shop prices?",
+    "why": "Use the sharper term and name the mechanism."
+   },
+   "source": {
+    "title": "Red Sea crisis (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Red_Sea_crisis"
+   }
+  },
+  {
+   "id": "goodharts-law",
+   "name": "Goodhart's law",
+   "point": "when a measure becomes a target, it stops being a good measure.",
+   "how": "If people are rewarded for a number, they may improve the number without improving the real thing. Teaching to the test is a classic case.",
+   "example": "Social platforms optimise for engagement. That can reward attention-grabbing content over useful content, though the size of the effect is debated.",
+   "say_better": {
+    "quick": "they're just playing the numbers",
+    "clearer": "That's Goodhart's law: once the metric became the target, people optimised the metric.",
+    "why": "Use the sharper term and name the mechanism."
+   },
+   "source": {
+    "title": "Goodhart's law (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Goodhart's_law"
+   }
+  },
+  {
+   "id": "jevons-paradox",
+   "name": "Jevons paradox",
+   "point": "making something more efficient can lead to using more of it.",
+   "how": "Efficiency makes each use cheaper. Cheaper use can increase demand enough to cancel out the savings. This is called the **rebound effect**.",
+   "example": "Fuel-efficient cars cost less per mile to run, which may encourage more driving. Evidence on how big this rebound is varies.",
+   "say_better": {
+    "quick": "it got cheaper so people use more",
+    "clearer": "That could be Jevons paradox: efficiency cuts the cost, so total use goes up.",
+    "why": "Use the sharper term and name the mechanism."
+   },
+   "source": {
+    "title": "Jevons paradox (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Jevons_paradox"
+   }
+  },
+  {
+   "id": "comparative-advantage",
+   "name": "Comparative advantage",
+   "point": "everyone gains by specialising in what they give up least to make.",
+   "how": "Even if one country is better at everything, both can gain by trading. Each focuses on what it does relatively best.",
+   "example": "Cheap container shipping made it easier to make goods far from buyers, which supported global specialisation.",
+   "say_better": {
+    "quick": "stick to what you're best at",
+    "clearer": "It's comparative advantage: specialise where your opportunity cost is lowest, then trade.",
+    "why": "Use the sharper term and name the mechanism."
+   },
+   "source": {
+    "title": "Comparative advantage (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Comparative_advantage"
+   }
+  },
+  {
+   "id": "bottlenecks-and-chokepoints",
+   "name": "Bottlenecks and the Theory of Constraints",
+   "point": "the slowest or narrowest step sets the pace for the whole system.",
+   "how": "Improving anything except the constraint doesn't speed up the whole. Find the limit first, then fix it.",
+   "example": "In 2021, missing chips stopped car production. A tiny part became the bottleneck for a whole industry.",
+   "say_better": {
+    "quick": "one bit is holding it all up",
+    "clearer": "The bottleneck is chips: until that constraint eases, nothing else speeds up production.",
+    "why": "Use the sharper term and name the mechanism."
+   },
+   "source": {
+    "title": "Theory of constraints (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Theory_of_constraints"
+   }
+  },
+  {
+   "id": "network-effects",
+   "name": "Network effects",
+   "point": "some things get more valuable as more people use them.",
+   "how": "Each new user adds value for existing users. This creates reinforcing growth and can lock in one winner.",
+   "example": "Payment apps and social networks grow this way. GPS became a shared timing backbone as more systems adopted it.",
+   "say_better": {
+    "quick": "everyone uses it because everyone uses it",
+    "clearer": "That's a network effect: each new user makes it more useful for everyone else.",
+    "why": "Use the sharper term and name the mechanism."
+   },
+   "source": {
+    "title": "Network effect (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Network_effect"
+   }
+  },
+  {
+   "id": "path-dependence",
+   "name": "Path dependence",
+   "point": "past choices limit today's options, even when better options exist.",
+   "how": "Early decisions create habits, standards and investments that are costly to undo. History shapes what comes next.",
+   "example": "Decades of chip specialisation left advanced manufacturing concentrated in Taiwan, which is hard to change quickly.",
+   "say_better": {
+    "quick": "we're stuck with how it started",
+    "clearer": "It's path dependence: early choices locked in a setup that's now costly to change.",
+    "why": "Use the sharper term and name the mechanism."
+   },
+   "source": {
+    "title": "Path dependence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Path_dependence"
+   }
+  },
+  {
+   "id": "tipping-points",
+   "name": "Tipping points",
+   "point": "small changes can build up quietly, then flip the system suddenly.",
+   "how": "A system can absorb pressure for a while. Past a threshold, it shifts quickly into a new state.",
+   "example": "In the 1840s Railway Mania, prices rose for years, then confidence broke and the market collapsed.",
+   "say_better": {
+    "quick": "it was fine until it suddenly wasn't",
+    "clearer": "It looks like a tipping point: pressure built slowly, then the system flipped.",
+    "why": "Use the sharper term and name the mechanism."
+   },
+   "source": {
+    "title": "Railway Mania (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Railway_Mania"
+   }
+  },
+  {
+   "id": "unintended-consequences",
+   "name": "Unintended consequences",
+   "point": "actions often cause results nobody planned.",
+   "how": "People design for the direct goal. Side effects show up elsewhere, later, or for other people.",
+   "example": "The shipping container cut costs, but it also displaced thousands of dock workers.",
+   "say_better": {
+    "quick": "that wasn't meant to happen",
+    "clearer": "That's an unintended consequence: the fix solved one problem and created another.",
+    "why": "Use the sharper term and name the mechanism."
+   },
+   "source": {
+    "title": "Unintended consequences (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Unintended_consequences"
+   }
+  },
+  {
+   "id": "tragedy-of-the-commons",
+   "name": "Tragedy of the Commons",
+   "point": "when everyone shares a resource, each may overuse it.",
+   "how": "If the benefit is personal but the cost is shared, individuals have a reason to take more. Without rules or agreements, the resource can run down.",
+   "example": "Panama's canal lake serves ships and supplies drinking water, so the same water has competing users.",
+   "say_better": {
+    "quick": "everyone takes a bit and it runs out",
+    "clearer": "That's the tragedy of the commons: shared costs, private gains, so the resource gets overused.",
+    "why": "Use the sharper term and name the mechanism."
+   },
+   "source": {
+    "title": "Tragedy of the commons (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tragedy_of_the_commons"
+   }
+  },
+  {
+   "id": "schelling-points",
+   "name": "Schelling points",
+   "point": "people can coordinate without talking by picking the obvious option.",
+   "how": "A **focal point** is a choice that stands out to everyone, like meeting 'under the clock' at noon. Shared expectations do the coordinating.",
+   "example": "In markets, round numbers often act as focal points for prices. Traders watch them because they expect others to.",
+   "say_better": {
+    "quick": "we just both knew where to go",
+    "clearer": "We landed on a Schelling point: the option that seemed obvious to both of us.",
+    "why": "Use the sharper term and name the mechanism."
+   },
+   "source": {
+    "title": "Focal point (game theory) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Focal_point_(game_theory)"
+   }
+  },
+  {
+   "id": "lindy-effect",
+   "name": "Lindy effect",
+   "point": "for some things that don't age, the longer they've lasted, the longer they're likely to last.",
+   "how": "A book read for 100 years is more likely to be read for another 100 than a new bestseller. This is a rough rule of thumb, not a law.",
+   "example": "Old ideas like supply and demand still guide thinking today. Some old technologies, like the shipping container, endure.",
+   "say_better": {
+    "quick": "it's been around ages so it'll stick",
+    "clearer": "By the Lindy effect, something that's lasted this long is likely to last longer, though it's only a rule of thumb.",
+    "why": "Use the sharper term and name the mechanism."
+   },
+   "source": {
+    "title": "Lindy effect (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Lindy_effect"
+   }
+  },
+  {
+   "id": "emergence",
+   "name": "Emergence",
+   "point": "the whole can behave in ways none of its parts do alone.",
+   "how": "Simple interactions between many parts can create patterns nobody designed. Traffic jams and market prices are examples.",
+   "example": "No single investor planned the Railway Mania. It emerged from thousands of separate decisions feeding each other.",
+   "say_better": {
+    "quick": "nobody planned it, it just happened",
+    "clearer": "It's emergence: the pattern came from many small interactions, not one plan.",
+    "why": "Use the sharper term and name the mechanism."
+   },
+   "source": {
+    "title": "Emergence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Emergence"
+   }
+  },
+  {
+   "id": "leverage-points",
+   "name": "Leverage points (Donella Meadows)",
+   "point": "some places in a system give big change from small pushes.",
+   "how": "Meadows ranked 12 places to intervene. Changing numbers like taxes is weak. Changing goals, rules and mindsets is stronger.",
+   "example": "Subsidising one chip plant tweaks a number. Changing the goal from cheap chips to secure supply reshapes whole industries.",
+   "say_better": {
+    "quick": "small change, big effect",
+    "clearer": "That's a leverage point: a small shift there changes how the whole system behaves.",
+    "why": "Use the sharper term and name the mechanism."
+   },
+   "source": {
+    "title": "Leverage Points: Places to Intervene in a System (Donella Meadows)",
+    "url": "https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/"
+   }
+  }
+ ],
+ "words": [
+  {
+   "term": "Feedback loop",
+   "meaning": "when a result circles back to its cause.",
+   "say": "There's a feedback loop, so the result changes the cause."
+  },
+  {
+   "term": "Rebound effect",
+   "meaning": "savings lost because people use more.",
+   "say": "The rebound effect ate most of the savings."
+  },
+  {
+   "term": "Constraint",
+   "meaning": "the limit that sets the pace.",
+   "say": "Fix the constraint first, then worry about the rest."
+  },
+  {
+   "term": "Focal point",
+   "meaning": "an option people pick because it's obvious.",
+   "say": "Round numbers act as a focal point."
+  },
+  {
+   "term": "Threshold",
+   "meaning": "the point where things suddenly change.",
+   "say": "Once it crossed the threshold, it flipped fast."
+  },
+  {
+   "term": "Leverage point",
+   "meaning": "a place where a small push gives big change.",
+   "say": "Find the leverage point before you push."
+  },
+  {
+   "term": "Opportunity cost",
+   "meaning": "what you give up by choosing something.",
+   "say": "The opportunity cost is the time I could spend elsewhere."
+  }
+ ]
+}

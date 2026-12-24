@@ -1,0 +1,914 @@
+{
+ "repos": {
+  "point": "these free tools let you draw, simulate or explore connections. Stars and dates were checked on GitHub on 24 Dec 2026.",
+  "note": "Flags: ⚠️ DEAD means no push in over 2 years. \"No clear licence\" means don't reuse the code without checking.",
+  "count": 25,
+  "words": [
+   {
+    "term": "Force-directed graph",
+    "meaning": "a layout where linked nodes pull together.",
+    "say": "Use a force-directed graph so related chains cluster."
+   },
+   {
+    "term": "Causal loop diagram",
+    "meaning": "a map of causes, effects and loops.",
+    "say": "Let's draw a causal loop diagram of the price spiral."
+   },
+   {
+    "term": "System dynamics",
+    "meaning": "modelling stocks, flows and feedback over time.",
+    "say": "System dynamics shows how the delay causes overshoot."
+   },
+   {
+    "term": "Agent-based model",
+    "meaning": "a simulation of many individual actors.",
+    "say": "An agent-based model shows how crowds emerge."
+   },
+   {
+    "term": "Licence",
+    "meaning": "the rules for reusing code.",
+    "say": "Check the licence before we reuse that code."
+   }
+  ]
+ },
+ "social": {
+  "point": "these free channels, podcasts and sites show how things connect, through stories, maps and data.",
+  "note": "Links were checked on 24 Dec 2026. A 200 response means the page loaded. It doesn't rate the content.",
+  "counts": {
+   "YouTube channels": 12,
+   "Podcasts": 2,
+   "Interactive and data sites": 9,
+   "Newsletters, communities and X": 5
+  },
+  "words": [
+   {
+    "term": "Explainer",
+    "meaning": "a piece that makes a hard topic clear.",
+    "say": "That explainer made the shipping crisis click."
+   },
+   {
+    "term": "Video essay",
+    "meaning": "a long video that argues a point.",
+    "say": "It's a video essay on how chips are made."
+   },
+   {
+    "term": "Primary source",
+    "meaning": "the original data or document.",
+    "say": "Let's check the primary source before we share it."
+   },
+   {
+    "term": "Commentary",
+    "meaning": "opinion and interpretation.",
+    "say": "That's commentary, so I'd check the facts."
+   }
+  ]
+ },
+ "groups": [
+  {
+   "id": "repos-1",
+   "tab": "Code & tools",
+   "title": "Best for the Nexus site",
+   "point": "for a static GitHub Pages site, browser graph libraries are the easiest fit.",
+   "kind": "repo",
+   "items": [
+    {
+     "name": "Cytoscape.js",
+     "note_name": "",
+     "links": [
+      {
+       "label": "https://github.com/cytoscape/cytoscape.js",
+       "url": "https://github.com/cytoscape/cytoscape.js"
+      }
+     ],
+     "stars": "11.3k",
+     "last_push": "9 Dec 2026",
+     "licence": "MIT",
+     "best_for": "Connection Web and chain graphs, with layouts and tap events. Top pick.",
+     "flags": ""
+    },
+    {
+     "name": "force-graph",
+     "note_name": "",
+     "links": [
+      {
+       "label": "https://github.com/vasturiano/force-graph",
+       "url": "https://github.com/vasturiano/force-graph"
+      }
+     ],
+     "stars": "2.2k",
+     "last_push": "27 Nov 2026",
+     "licence": "MIT",
+     "best_for": "Simple, fast 2D force-directed web on canvas.",
+     "flags": ""
+    },
+    {
+     "name": "3d-force-graph",
+     "note_name": "",
+     "links": [
+      {
+       "label": "https://github.com/vasturiano/3d-force-graph",
+       "url": "https://github.com/vasturiano/3d-force-graph"
+      }
+     ],
+     "stars": "6.7k",
+     "last_push": "22 Dec 2026",
+     "licence": "MIT",
+     "best_for": "3D web. Stylish, but heavier on phones.",
+     "flags": ""
+    },
+    {
+     "name": "vis-network",
+     "note_name": "",
+     "links": [
+      {
+       "label": "https://github.com/visjs/vis-network",
+       "url": "https://github.com/visjs/vis-network"
+      }
+     ],
+     "stars": "3.7k",
+     "last_push": "23 Dec 2026",
+     "licence": "Apache-2.0",
+     "best_for": "Easy network views with built-in interaction.",
+     "flags": ""
+    },
+    {
+     "name": "sigma.js",
+     "note_name": "",
+     "links": [
+      {
+       "label": "https://github.com/jacomyal/sigma.js",
+       "url": "https://github.com/jacomyal/sigma.js"
+      }
+     ],
+     "stars": "12.3k",
+     "last_push": "23 Dec 2026",
+     "licence": "MIT",
+     "best_for": "Very large graphs. More than Nexus needs.",
+     "flags": ""
+    },
+    {
+     "name": "d3-force",
+     "note_name": "",
+     "links": [
+      {
+       "label": "https://github.com/d3/d3-force",
+       "url": "https://github.com/d3/d3-force"
+      }
+     ],
+     "stars": "2.0k",
+     "last_push": "16 Dec 2026",
+     "licence": "ISC",
+     "best_for": "Layout engine only, if you draw your own nodes.",
+     "flags": ""
+    },
+    {
+     "name": "Mermaid",
+     "note_name": "",
+     "links": [
+      {
+       "label": "https://github.com/mermaid-js/mermaid",
+       "url": "https://github.com/mermaid-js/mermaid"
+      }
+     ],
+     "stars": "91.6k",
+     "last_push": "23 Dec 2026",
+     "licence": "MIT",
+     "best_for": "Draw each chain as a flowchart from text.",
+     "flags": ""
+    },
+    {
+     "name": "Markmap",
+     "note_name": "",
+     "links": [
+      {
+       "label": "https://github.com/markmap/markmap",
+       "url": "https://github.com/markmap/markmap"
+      }
+     ],
+     "stars": "13.4k",
+     "last_push": "17 Dec 2026",
+     "licence": "MIT",
+     "best_for": "Mind-map view of the models library.",
+     "flags": ""
+    }
+   ],
+   "say_better": {
+    "quick": "which one for the web thing",
+    "clearer": "Which library should draw the Connection Web on phones: Cytoscape.js or force-graph?",
+    "why": "Name the specific thing. Naming the two options gets a direct comparison."
+   },
+   "what_to_do": null
+  },
+  {
+   "id": "repos-2",
+   "tab": "Code & tools",
+   "title": "Feedback loops and systems simulation",
+   "point": "these let you build a system and watch loops play out.",
+   "kind": "repo",
+   "items": [
+    {
+     "name": "Loopy",
+     "note_name": "(Nicky Case)",
+     "links": [
+      {
+       "label": "https://github.com/ncase/loopy",
+       "url": "https://github.com/ncase/loopy"
+      },
+      {
+       "label": "https://ncase.me/loopy/",
+       "url": "https://ncase.me/loopy/"
+      }
+     ],
+     "stars": "1.8k",
+     "last_push": "8 Jul 2024",
+     "licence": "CC0",
+     "best_for": "Draw circles and arrows, press play, watch loops run. Best for beginners.",
+     "flags": "⚠️ DEAD flag, but still works in the browser and is complete."
+    },
+    {
+     "name": "Insight Maker",
+     "note_name": "engine",
+     "links": [
+      {
+       "label": "https://github.com/scottfr/simulation",
+       "url": "https://github.com/scottfr/simulation"
+      },
+      {
+       "label": "https://insightmaker.com/",
+       "url": "https://insightmaker.com/"
+      }
+     ],
+     "stars": "170",
+     "last_push": "27 Jun 2026",
+     "licence": "No clear licence",
+     "best_for": "Free browser tool for system dynamics and agent models.",
+     "flags": "No clear licence"
+    },
+    {
+     "name": "PySD",
+     "note_name": "",
+     "links": [
+      {
+       "label": "https://github.com/SDXorg/pysd",
+       "url": "https://github.com/SDXorg/pysd"
+      }
+     ],
+     "stars": "469",
+     "last_push": "2 Dec 2026",
+     "licence": "MIT",
+     "best_for": "Run stock-and-flow models in Python.",
+     "flags": "–"
+    },
+    {
+     "name": "BPTK-Py",
+     "note_name": "",
+     "links": [
+      {
+       "label": "https://github.com/transentis/bptk_py",
+       "url": "https://github.com/transentis/bptk_py"
+      }
+     ],
+     "stars": "41",
+     "last_push": "4 Dec 2026",
+     "licence": "MIT",
+     "best_for": "System dynamics and agent models in Python.",
+     "flags": "Small project"
+    },
+    {
+     "name": "Mesa",
+     "note_name": "",
+     "links": [
+      {
+       "label": "https://github.com/mesa/mesa",
+       "url": "https://github.com/mesa/mesa"
+      }
+     ],
+     "stars": "4.0k",
+     "last_push": "23 Dec 2026",
+     "licence": "Apache-2.0",
+     "best_for": "Agent-based models, good for emergence.",
+     "flags": "–"
+    },
+    {
+     "name": "NetLogo",
+     "note_name": "",
+     "links": [
+      {
+       "label": "https://github.com/NetLogo/NetLogo",
+       "url": "https://github.com/NetLogo/NetLogo"
+      }
+     ],
+     "stars": "1.2k",
+     "last_push": "22 Dec 2026",
+     "licence": "GPL-2.0",
+     "best_for": "Agent models with a visual world. Desktop app.",
+     "flags": "–"
+    }
+   ],
+   "say_better": null,
+   "what_to_do": null
+  },
+  {
+   "id": "repos-3",
+   "tab": "Code & tools",
+   "title": "Playable explainers and knowledge maps",
+   "point": "these show connections through play or linked notes.",
+   "kind": "repo",
+   "items": [
+    {
+     "name": "The Evolution of Trust",
+     "note_name": "",
+     "links": [
+      {
+       "label": "https://github.com/ncase/trust",
+       "url": "https://github.com/ncase/trust"
+      },
+      {
+       "label": "https://ncase.me/trust/",
+       "url": "https://ncase.me/trust/"
+      }
+     ],
+     "stars": "6.4k",
+     "last_push": "29 Dec 2025",
+     "licence": "CC0",
+     "best_for": "Playable explainer of cooperation. Model for interactive lessons.",
+     "flags": "Quiet over 6 months"
+    },
+    {
+     "name": "Parable of the Polygons",
+     "note_name": "",
+     "links": [
+      {
+       "label": "https://github.com/ncase/polygons",
+       "url": "https://github.com/ncase/polygons"
+      },
+      {
+       "label": "https://ncase.me/polygons/",
+       "url": "https://ncase.me/polygons/"
+      }
+     ],
+     "stars": "1.4k",
+     "last_push": "7 Nov 2022",
+     "licence": "CC0",
+     "best_for": "How small choices add up to big patterns.",
+     "flags": "⚠️ DEAD flag, still playable"
+    },
+    {
+     "name": "Awesome Explorables",
+     "note_name": "",
+     "links": [
+      {
+       "label": "https://github.com/blob42/awesome-explorables",
+       "url": "https://github.com/blob42/awesome-explorables"
+      }
+     ],
+     "stars": "1.1k",
+     "last_push": "14 Aug 2026",
+     "licence": "CC0",
+     "best_for": "Curated list of interactive explainers.",
+     "flags": "–"
+    },
+    {
+     "name": "Gephi",
+     "note_name": "",
+     "links": [
+      {
+       "label": "https://github.com/gephi/gephi",
+       "url": "https://github.com/gephi/gephi"
+      }
+     ],
+     "stars": "6.7k",
+     "last_push": "6 Dec 2026",
+     "licence": "GPL-3.0",
+     "best_for": "Explore and style large networks. Desktop.",
+     "flags": "–"
+    },
+    {
+     "name": "draw.io",
+     "note_name": "",
+     "links": [
+      {
+       "label": "https://github.com/jgraph/drawio",
+       "url": "https://github.com/jgraph/drawio"
+      }
+     ],
+     "stars": "10.0k",
+     "last_push": "23 Dec 2026",
+     "licence": "Apache-2.0",
+     "best_for": "Hand-drawn causal loop diagrams.",
+     "flags": "–"
+    },
+    {
+     "name": "Logseq",
+     "note_name": "",
+     "links": [
+      {
+       "label": "https://github.com/logseq/logseq",
+       "url": "https://github.com/logseq/logseq"
+      }
+     ],
+     "stars": "46.0k",
+     "last_push": "24 Dec 2026",
+     "licence": "AGPL-3.0",
+     "best_for": "Linked notes with a graph view.",
+     "flags": "–"
+    },
+    {
+     "name": "Foam",
+     "note_name": "",
+     "links": [
+      {
+       "label": "https://github.com/foambubble/foam",
+       "url": "https://github.com/foambubble/foam"
+      }
+     ],
+     "stars": "17.5k",
+     "last_push": "22 Dec 2026",
+     "licence": "No clear licence",
+     "best_for": "Backlinks and graph in VS Code.",
+     "flags": "No clear licence"
+    },
+    {
+     "name": "Quartz",
+     "note_name": "",
+     "links": [
+      {
+       "label": "https://github.com/jackyzha0/quartz",
+       "url": "https://github.com/jackyzha0/quartz"
+      }
+     ],
+     "stars": "13.8k",
+     "last_push": "23 Dec 2026",
+     "licence": "MIT",
+     "best_for": "Publish linked notes as a site with a graph view.",
+     "flags": "–"
+    }
+   ],
+   "say_better": null,
+   "what_to_do": null
+  },
+  {
+   "id": "repos-4",
+   "tab": "Code & tools",
+   "title": "Small or stale causal-loop tools",
+   "point": "most dedicated causal-loop diagram apps on GitHub are tiny or unmaintained.",
+   "kind": "repo",
+   "items": [
+    {
+     "name": "schucan/CLD",
+     "note_name": "",
+     "links": [
+      {
+       "label": "schucan/CLD",
+       "url": "https://github.com/schucan/CLD"
+      }
+     ],
+     "stars": "8",
+     "last_push": "18 Jun 2024",
+     "licence": "",
+     "best_for": "",
+     "flags": "⚠️ DEAD, no clear licence"
+    },
+    {
+     "name": "fabid/cldx",
+     "note_name": "",
+     "links": [
+      {
+       "label": "fabid/cldx",
+       "url": "https://github.com/fabid/cldx"
+      }
+     ],
+     "stars": "16",
+     "last_push": "6 May 2018",
+     "licence": "",
+     "best_for": "",
+     "flags": "⚠️ DEAD"
+    },
+    {
+     "name": "BayramAnnakov/systems-thinking-skills",
+     "note_name": "",
+     "links": [
+      {
+       "label": "BayramAnnakov/systems-thinking-skills",
+       "url": "https://github.com/BayramAnnakov/systems-thinking-skills"
+      }
+     ],
+     "stars": "31",
+     "last_push": "12 Dec 2026",
+     "licence": "",
+     "best_for": "",
+     "flags": "Active, but built as AI assistant skills"
+    }
+   ],
+   "say_better": null,
+   "what_to_do": "use Loopy or draw.io for causal loops, and Cytoscape.js for the site."
+  },
+  {
+   "id": "social-youtube-channels",
+   "tab": "YouTube channels",
+   "title": "YouTube channels",
+   "point": "video essays are great for seeing chains unfold.",
+   "kind": "social",
+   "items": [
+    {
+     "name": "Wendover Productions",
+     "links": [
+      {
+       "label": "https://www.youtube.com/@wendoverproductions",
+       "url": "https://www.youtube.com/@wendoverproductions"
+      }
+     ],
+     "link_text": "",
+     "best_for": "Logistics, aviation, infrastructure and how systems fit together.",
+     "watch_out": "–",
+     "note": ""
+    },
+    {
+     "name": "Half as Interesting",
+     "links": [
+      {
+       "label": "https://www.youtube.com/@halfasinteresting",
+       "url": "https://www.youtube.com/@halfasinteresting"
+      }
+     ],
+     "link_text": "",
+     "best_for": "Short, light explainers from the Wendover team.",
+     "watch_out": "Lighter depth",
+     "note": ""
+    },
+    {
+     "name": "Asianometry",
+     "links": [
+      {
+       "label": "https://www.youtube.com/@Asianometry",
+       "url": "https://www.youtube.com/@Asianometry"
+      }
+     ],
+     "link_text": "",
+     "best_for": "Semiconductors, Taiwan, supply chains and industry history.",
+     "watch_out": "–",
+     "note": ""
+    },
+    {
+     "name": "PolyMatter",
+     "links": [
+      {
+       "label": "https://www.youtube.com/@PolyMatter",
+       "url": "https://www.youtube.com/@PolyMatter"
+      }
+     ],
+     "link_text": "",
+     "best_for": "Economics and geopolitics of countries and industries.",
+     "watch_out": "–",
+     "note": ""
+    },
+    {
+     "name": "Practical Engineering",
+     "links": [
+      {
+       "label": "https://www.youtube.com/@PracticalEngineeringChannel",
+       "url": "https://www.youtube.com/@PracticalEngineeringChannel"
+      }
+     ],
+     "link_text": "",
+     "best_for": "Infrastructure: grids, water, bridges and how failures spread.",
+     "watch_out": "–",
+     "note": ""
+    },
+    {
+     "name": "Real Engineering",
+     "links": [
+      {
+       "label": "https://www.youtube.com/@realengineering",
+       "url": "https://www.youtube.com/@realengineering"
+      }
+     ],
+     "link_text": "",
+     "best_for": "Engineering behind big systems and technologies.",
+     "watch_out": "–",
+     "note": ""
+    },
+    {
+     "name": "Veritasium",
+     "links": [
+      {
+       "label": "https://www.youtube.com/@veritasium",
+       "url": "https://www.youtube.com/@veritasium"
+      }
+     ],
+     "link_text": "",
+     "best_for": "Science, chaos and the butterfly effect.",
+     "watch_out": "–",
+     "note": ""
+    },
+    {
+     "name": "Economics Explained",
+     "links": [
+      {
+       "label": "https://www.youtube.com/@EconomicsExplained",
+       "url": "https://www.youtube.com/@EconomicsExplained"
+      }
+     ],
+     "link_text": "",
+     "best_for": "Country economies and macro links.",
+     "watch_out": "Treat bold claims with care and check numbers against official data.",
+     "note": ""
+    },
+    {
+     "name": "Crash Course",
+     "links": [
+      {
+       "label": "https://www.youtube.com/crashcourse",
+       "url": "https://www.youtube.com/crashcourse"
+      }
+     ],
+     "link_text": "",
+     "best_for": "Quick economics and history basics.",
+     "watch_out": "Entry level",
+     "note": ""
+    },
+    {
+     "name": "Kurzgesagt",
+     "links": [
+      {
+       "label": "https://www.youtube.com/@kurzgesagt",
+       "url": "https://www.youtube.com/@kurzgesagt"
+      }
+     ],
+     "link_text": "",
+     "best_for": "Animated big-picture science and society.",
+     "watch_out": "Simplified",
+     "note": ""
+    },
+    {
+     "name": "CaspianReport",
+     "links": [
+      {
+       "label": "https://www.youtube.com/@CaspianReport",
+       "url": "https://www.youtube.com/@CaspianReport"
+      }
+     ],
+     "link_text": "",
+     "best_for": "Geopolitics and chokepoints.",
+     "watch_out": "Commentary, not neutral data",
+     "note": ""
+    },
+    {
+     "name": "Complexity Explorer",
+     "links": [
+      {
+       "label": "https://www.youtube.com/ComplexityExplorer",
+       "url": "https://www.youtube.com/ComplexityExplorer"
+      }
+     ],
+     "link_text": "",
+     "best_for": "Lectures on complex systems.",
+     "watch_out": "Academic pace",
+     "note": ""
+    }
+   ],
+   "say_better": {
+    "quick": "send me some videos on this stuff",
+    "clearer": "Which three videos best show a supply chain ripple, starting with Wendover's shipping explainers?",
+    "why": "Name the specific thing. A clear ask gets a short, useful list."
+   },
+   "what_to_do": null
+  },
+  {
+   "id": "social-podcasts",
+   "tab": "Podcasts",
+   "title": "Podcasts",
+   "point": "podcasts are good for hearing experts trace causes.",
+   "kind": "social",
+   "items": [
+    {
+     "name": "EconTalk",
+     "links": [
+      {
+       "label": "https://www.econtalk.org/",
+       "url": "https://www.econtalk.org/"
+      }
+     ],
+     "link_text": "",
+     "best_for": "Long conversations on economics, incentives and unintended effects.",
+     "watch_out": "",
+     "note": ""
+    },
+    {
+     "name": "Hidden Brain",
+     "links": [
+      {
+       "label": "https://www.hiddenbrain.org/",
+       "url": "https://www.hiddenbrain.org/"
+      }
+     ],
+     "link_text": "",
+     "best_for": "Human behaviour and hidden forces behind choices.",
+     "watch_out": "",
+     "note": ""
+    }
+   ],
+   "say_better": null,
+   "what_to_do": null
+  },
+  {
+   "id": "social-interactive-and-data-sites",
+   "tab": "Interactive and data sites",
+   "title": "Interactive and data sites",
+   "point": "play with systems or check the numbers yourself.",
+   "kind": "social",
+   "items": [
+    {
+     "name": "Loopy",
+     "links": [
+      {
+       "label": "https://ncase.me/loopy/",
+       "url": "https://ncase.me/loopy/"
+      }
+     ],
+     "link_text": "",
+     "best_for": "Draw feedback loops and press play.",
+     "watch_out": "",
+     "note": ""
+    },
+    {
+     "name": "Nicky Case",
+     "links": [
+      {
+       "label": "https://ncase.me/",
+       "url": "https://ncase.me/"
+      }
+     ],
+     "link_text": "",
+     "best_for": "Playable explainers of systems and behaviour.",
+     "watch_out": "",
+     "note": ""
+    },
+    {
+     "name": "Explorable Explanations",
+     "links": [
+      {
+       "label": "https://explorabl.es/",
+       "url": "https://explorabl.es/"
+      }
+     ],
+     "link_text": "",
+     "best_for": "Hub of interactive explainers.",
+     "watch_out": "",
+     "note": ""
+    },
+    {
+     "name": "Complexity Explorer",
+     "links": [
+      {
+       "label": "https://www.complexityexplorer.org/",
+       "url": "https://www.complexityexplorer.org/"
+      }
+     ],
+     "link_text": "",
+     "best_for": "Free courses on complexity from the Santa Fe Institute.",
+     "watch_out": "",
+     "note": ""
+    },
+    {
+     "name": "Our World in Data",
+     "links": [
+      {
+       "label": "https://ourworldindata.org/",
+       "url": "https://ourworldindata.org/"
+      }
+     ],
+     "link_text": "",
+     "best_for": "Check cross-country numbers behind a chain.",
+     "watch_out": "",
+     "note": ""
+    },
+    {
+     "name": "Donella Meadows Project",
+     "links": [
+      {
+       "label": "https://donellameadows.org/",
+       "url": "https://donellameadows.org/"
+      }
+     ],
+     "link_text": "",
+     "best_for": "Systems thinking essays and leverage points.",
+     "watch_out": "",
+     "note": ""
+    },
+    {
+     "name": "The Systems Thinker",
+     "links": [
+      {
+       "label": "https://thesystemsthinker.com/",
+       "url": "https://thesystemsthinker.com/"
+      }
+     ],
+     "link_text": "",
+     "best_for": "Causal loops and system archetypes.",
+     "watch_out": "",
+     "note": ""
+    },
+    {
+     "name": "Insight Maker",
+     "links": [
+      {
+       "label": "https://insightmaker.com/",
+       "url": "https://insightmaker.com/"
+      }
+     ],
+     "link_text": "",
+     "best_for": "Build and run simple system models in the browser.",
+     "watch_out": "",
+     "note": ""
+    },
+    {
+     "name": "Kumu",
+     "links": [
+      {
+       "label": "https://kumu.io/",
+       "url": "https://kumu.io/"
+      }
+     ],
+     "link_text": "",
+     "best_for": "Map systems and relationships visually (free tier).",
+     "watch_out": "",
+     "note": ""
+    }
+   ],
+   "say_better": null,
+   "what_to_do": null
+  },
+  {
+   "id": "social-newsletters-communities-and-x",
+   "tab": "Newsletters, communities and X",
+   "title": "Newsletters, communities and X",
+   "point": "follow ongoing discussion, but treat posts as leads, not proof.",
+   "kind": "social",
+   "items": [
+    {
+     "name": "Systems thinking newsletter (Substack)",
+     "links": [
+      {
+       "label": "https://systemthink.substack.com/",
+       "url": "https://systemthink.substack.com/"
+      }
+     ],
+     "link_text": "",
+     "best_for": "",
+     "watch_out": "",
+     "note": "Systems thinking posts. Check claims."
+    },
+    {
+     "name": "r/SystemsTheory",
+     "links": [
+      {
+       "label": "https://www.reddit.com/r/SystemsTheory/",
+       "url": "https://www.reddit.com/r/SystemsTheory/"
+      }
+     ],
+     "link_text": "",
+     "best_for": "",
+     "watch_out": "",
+     "note": "Community discussion and book tips."
+    },
+    {
+     "name": "r/systemsthinking",
+     "links": [
+      {
+       "label": "https://www.reddit.com/r/systemsthinking/",
+       "url": "https://www.reddit.com/r/systemsthinking/"
+      }
+     ],
+     "link_text": "",
+     "best_for": "",
+     "watch_out": "",
+     "note": "Community discussion."
+    },
+    {
+     "name": "Farnam Street mental models",
+     "links": [
+      {
+       "label": "https://fs.blog/mental-models/",
+       "url": "https://fs.blog/mental-models/"
+      }
+     ],
+     "link_text": "",
+     "best_for": "",
+     "watch_out": "",
+     "note": "Plain guides to mental models."
+    },
+    {
+     "name": "X (Twitter)",
+     "links": [],
+     "link_text": "Search \"systems thinking\" or \"second-order effects\"",
+     "best_for": "",
+     "watch_out": "",
+     "note": "Useful for spotting stories, but verify with primary sources."
+    }
+   ],
+   "say_better": null,
+   "what_to_do": "pick one Wendover or Asianometry video a week, then trace its chain with the Nexus Method."
+  }
+ ]
+}
