@@ -1,6 +1,6 @@
 /* Nexus service worker: offline-first (cache-first) for everything the app needs.
    IMPORTANT: bump CACHE_VERSION on every deploy so visitors get the new files. */
-const CACHE_VERSION = "v2-1a1e9ab1";
+const CACHE_VERSION = "v2-1a2d9106";
 const CACHE = "nexus-cache-" + CACHE_VERSION;
 const ASSETS = [
   "./",

@@ -22,6 +22,24 @@
     }
   ],
   "credits": {
+    "pic-03": {
+      "kind": "photo",
+      "title": "Reservoir with a wide exposed shore",
+      "author": "Briangeorge1945",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Low_water_October_2018.jpg",
+      "note": "Resized."
+    },
+    "pic-04": {
+      "kind": "photo",
+      "title": "Harbour with boats resting on the harbour floor",
+      "author": "Jens Bludau",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Saint_Peter_Port_Harbour_Low_Tide.jpg",
+      "note": "Resized."
+    },
     "pic-05": {
       "kind": "photo",
       "title": "Combine harvester at work",
@@ -84,8 +102,8 @@
       "skill": "Picture round",
       "mode": "choice",
       "img": "pic-01",
-      "alt": "Illustration of a narrow canal with boats on the water and stone walls.",
-      "prompt": "Look at the boats on the water. What happens next for the boats waiting behind?",
+      "alt": "Illustration of three boats waiting in a wide basin where the water narrows into a canal lock, with one boat already inside the lock between closed gates.",
+      "prompt": "Look at the three boats in the wide part of the water. What happens next for them?",
       "options": [
         {
           "t": "They wait their turn until the boat already inside has passed through.",
@@ -100,7 +118,7 @@
           "ok": false
         }
       ],
-      "explain": "Only one boat fits in the narrow chamber at a time. The boats lined up behind have to wait for it to leave. A narrow point like this sets the pace for everything behind it.",
+      "explain": "The wide basin narrows into a lock that holds one boat at a time. That lock is occupied, and its gates are closed, so the three boats in the basin have to wait their turn. A narrow point like this sets the pace for everything behind it.",
       "word": "Bottleneck"
     },
     {
@@ -109,7 +127,7 @@
       "skill": "Picture round",
       "mode": "choice",
       "img": "pic-02",
-      "alt": "Illustration of a stone mill beside a river, with water pouring down beside the building.",
+      "alt": "Illustration of a mill: a raised wooden channel carries water from a pond onto a large wheel connected to machinery inside.",
       "prompt": "Water is pouring down onto the big wheel. What happens next?",
       "options": [
         {
@@ -125,7 +143,7 @@
           "ok": false
         }
       ],
-      "explain": "The water's push becomes the wheel's turning, and the turning becomes work inside the mill. One change passes along to the next: a chain.",
+      "explain": "Water from the pond runs along the raised channel and falls onto the wheel. The water turns the wheel, and the axle and gears pass that movement into the mill. One change passes along to the next: a chain.",
       "word": "Chain"
     },
     {
@@ -134,7 +152,7 @@
       "skill": "Picture round",
       "mode": "choice",
       "img": "pic-03",
-      "alt": "Illustration of a reservoir behind a dam, with a wide area of dry, cracked ground around the water.",
+      "alt": "Photo of a reservoir with a wide band of exposed shore between the water and the grassy hills.",
       "prompt": "Look at the ground around the water. If the dry weather keeps going, what is most likely next?",
       "options": [
         {
@@ -142,15 +160,15 @@
           "ok": true
         },
         {
-          "t": "The cracked ground fills the reservoir back up.",
+          "t": "The water stays at the same level, because a reservoir holds on to whatever is in it.",
           "ok": false
         },
         {
-          "t": "The dam gets taller on its own.",
+          "t": "The water rises back to its old level, even without more rain.",
           "ok": false
         }
       ],
-      "explain": "The wide band of cracked mud shows the water used to stand much higher. If dry weather continues, the store keeps shrinking, and the shortage reaches whoever depends on it. A picture shows the state now, not a certainty about the future.",
+      "explain": "The wide band of exposed shore shows that the water has stood higher. If dry weather continues, the store is likely to shrink further, and the shortage can reach whoever depends on it. A picture shows the state now, not a certainty about the future.",
       "word": "Knock-on effect"
     },
     {
@@ -159,11 +177,11 @@
       "skill": "Picture round",
       "mode": "choice",
       "img": "pic-04",
-      "alt": "Illustration of a small harbour with boats resting on wet mud, and birds in the sky.",
-      "prompt": "Birds are flying over boats resting on the mud. Which reading goes further than the picture can support?",
+      "alt": "Photo of a harbour with boats resting on exposed mud, and vehicles and buildings above the stone harbour wall.",
+      "prompt": "Boats are resting on the mud, and vehicles are parked above the harbour wall. Which reading goes further than the picture can support?",
       "options": [
         {
-          "t": "The birds flying overhead made the water go out.",
+          "t": "The parked vehicles made the water leave the harbour.",
           "ok": true
         },
         {
@@ -171,11 +189,11 @@
           "ok": false
         },
         {
-          "t": "The boats are tilted, and the ropes lie slack.",
+          "t": "The boats are below the wall, and the vehicles are on the road above it.",
           "ok": false
         }
       ],
-      "explain": "Two things in the same scene can happen together without one causing the other. The tide going out explains the boats on the mud. The birds are just there at the same time. Seeing both doesn't show a cause.",
+      "explain": "Two things in the same scene can happen together without one causing the other. The tide going out explains the boats on the mud. The parked vehicles are just there at the same time. Seeing both doesn't show a cause.",
       "word": "Correlation"
     },
     {
@@ -209,17 +227,27 @@
       "skill": "Picture round",
       "mode": "tap",
       "img": "pic-06",
-      "alt": "Illustration of a country road leading onto a narrow stone bridge, with cars queued on the approach and a red car on the far side.",
+      "alt": "Illustration seen from above of a two-lane road narrowing into a single-lane bridge, with cars waiting in both lanes and an orange car on the bridge.",
       "prompt": "Tap the spot that holds up all the traffic on this road.",
       "targets": [
         {
-          "x": 60,
-          "y": 46,
-          "r": 11
+          "x": 50,
+          "y": 52,
+          "r": 8
+        },
+        {
+          "x": 50,
+          "y": 39,
+          "r": 8
+        },
+        {
+          "x": 50,
+          "y": 29,
+          "r": 7
         }
       ],
       "hint": "Look for where the road narrows and every vehicle has to pass.",
-      "explain": "The road runs straight onto a narrow stone bridge, and the bridge is only wide enough for one car at a time. The cars on the near side are queued with their brake lights on, waiting for the red car coming the other way to clear it. The bridge sets how fast the whole road can move. That's a bottleneck: the tightest point limits the flow.",
+      "explain": "The road runs straight to the bridge, where its two lanes narrow into one. Cars are waiting in both lanes while the orange car crosses from the other side. The bridge sets how fast the whole road can move. That's a bottleneck: the tightest point limits the flow.",
       "word": "Bottleneck"
     },
     {
@@ -228,17 +256,32 @@
       "skill": "Picture round",
       "mode": "tap",
       "img": "pic-07",
-      "alt": "Illustration of a road crossing a railway, with a train passing and vehicles waiting on the road.",
+      "alt": "Illustration of a road crossing a railway, with a train approaching and cars and a cyclist waiting on the road.",
       "prompt": "Tap what is stopping the road traffic from moving.",
       "targets": [
         {
-          "x": 36,
-          "y": 51,
-          "r": 16
+          "x": 50,
+          "y": 52,
+          "r": 7
+        },
+        {
+          "x": 51,
+          "y": 44,
+          "r": 7
+        },
+        {
+          "x": 76,
+          "y": 52,
+          "r": 6
+        },
+        {
+          "x": 28,
+          "y": 43,
+          "r": 9
         }
       ],
       "hint": "Look at what lies across the road.",
-      "explain": "The striped barriers are down across the road while the train passes. Cars and the cyclist have to wait. For a while, the crossing is the bottleneck, and the delay ripples back to everyone behind.",
+      "explain": "The striped barriers are down across the road as the train approaches. The cars and the cyclist have to wait. For a while, the crossing is the bottleneck, and the delay ripples back to everyone behind.",
       "word": "Bottleneck"
     },
     {
@@ -247,22 +290,27 @@
       "skill": "Picture round",
       "mode": "tap",
       "img": "pic-08",
-      "alt": "Illustration of a quarry cut into a hillside, with a digging machine, stacks of stone blocks and a road.",
+      "alt": "Illustration from above of a quarry surrounded by steep rock walls, with digging machines, stacks of stone and a road leading out to the right.",
       "prompt": "Stone has to leave this quarry. Tap the part that limits how much can get out.",
       "targets": [
         {
-          "x": 84,
-          "y": 40,
-          "r": 11
+          "x": 65,
+          "y": 50,
+          "r": 7
         },
         {
-          "x": 78,
-          "y": 58,
-          "r": 9
+          "x": 77,
+          "y": 50,
+          "r": 7
+        },
+        {
+          "x": 88,
+          "y": 50,
+          "r": 7
         }
       ],
       "hint": "Follow the way out.",
-      "explain": "The way out is a single narrow road winding up the side, with one loaded lorry on it. However fast the digger works, stone can only leave as fast as that road allows.",
+      "explain": "The only way out is a single narrow road through the rock wall on the right. Two loaded lorries are on it, one behind the other. However fast the two diggers work, stone can only leave as fast as that road allows.",
       "word": "Constraint"
     },
     {
@@ -271,17 +319,22 @@
       "skill": "Picture round",
       "mode": "tap",
       "img": "pic-09",
-      "alt": "Illustration of the inside of a weaving mill with several looms and tall windows.",
-      "prompt": "Tap the machine that is holding up the work in this room.",
+      "alt": "Illustration of three machine stations joined by a conveyor belt, with boxes piled up before the middle station and tools on the floor.",
+      "prompt": "Tap the machine that is holding up the work here.",
       "targets": [
         {
-          "x": 55,
-          "y": 66,
-          "r": 18
+          "x": 54,
+          "y": 52,
+          "r": 12
+        },
+        {
+          "x": 49,
+          "y": 73,
+          "r": 7
         }
       ],
-      "hint": "Compare the loom in front with the ones behind it.",
-      "explain": "The loom in front has a loose thread hanging down and isn't weaving. The looms behind are set up and running. One stopped machine can slow the whole line if the next step depends on it.",
+      "hint": "Compare the machines and the boxes waiting in front of them.",
+      "explain": "Boxes have piled up in front of the middle machine. A panel lies on the floor beside a spanner, which suggests that machine has been opened for repair. The conveyor on its other side is empty. One stopped machine can slow the whole line, because the next step depends on it.",
       "word": "Bottleneck"
     },
     {
@@ -309,17 +362,17 @@
       "skill": "Picture round",
       "mode": "tap",
       "img": "pic-11",
-      "alt": "Illustration of a grassy hillside with a plume of smoke rising from a dark patch, and a stone house nearby.",
+      "alt": "Illustration of dry grass with flames and smoke beside a burnt patch, a pond and a house behind a stone wall.",
       "prompt": "Tap where a small change could feed on itself and grow.",
       "targets": [
         {
-          "x": 33,
-          "y": 64,
-          "r": 14
+          "x": 36,
+          "y": 54,
+          "r": 12
         }
       ],
-      "hint": "Look for the dark patch with smoke.",
-      "explain": "The dark, smoking patch is burning in dry grass. Fire can dry and heat the grass around it, which helps the fire spread, which dries more grass. That's a reinforcing loop: the result feeds back and adds to the cause. Whether it keeps growing depends on wind, moisture and people putting it out, which a picture can't show.",
+      "hint": "Look for the flames beside the dark patch.",
+      "explain": "The fire is burning in dry grass and has already left a dark patch behind it. Fire can dry and heat the grass around it, which helps the fire spread, which dries more grass. That's a reinforcing loop: the result feeds back and adds to the cause. Whether it keeps growing depends on wind, moisture and people putting it out, which a picture can't show.",
       "word": "Reinforcing loop"
     },
     {
@@ -328,24 +381,24 @@
       "skill": "Picture round",
       "mode": "match",
       "img": "pic-12",
-      "alt": "Illustration of an apple orchard with trees full of fruit, wooden boxes at the edge, a ladder and a basket.",
+      "alt": "Illustration of a flowering tree, bees, wooden beehives, a ladder and an empty wheelbarrow.",
       "prompt": "Two things here help each other. Tap both.",
       "targets": [
         {
-          "x": 30,
-          "y": 30,
-          "r": 16,
-          "label": "the apple trees in blossom and fruit"
+          "x": 23,
+          "y": 29,
+          "r": 17,
+          "label": "the flowering tree"
         },
         {
           "x": 78,
-          "y": 58,
-          "r": 12,
+          "y": 65,
+          "r": 13,
           "label": "the hives with bees"
         }
       ],
       "hint": "One gives food, the other helps fruit form.",
-      "explain": "Bees visit the apple blossom and carry pollen, which helps the trees form fruit. The blossom feeds the bees. Each side supports the other, so a knock to one can ripple to the other. The picture shows them together; it doesn't measure how strong the link is.",
+      "explain": "Bees visit the blossom and carry pollen, which helps the tree form fruit. The blossom feeds the bees. Each side supports the other, so a knock to one can ripple to the other. The picture shows them together; it doesn't measure how strong the link is.",
       "word": "Feedback loop"
     },
     {
@@ -354,22 +407,27 @@
       "skill": "Picture round",
       "mode": "tap",
       "img": "pic-13",
-      "alt": "Illustration of a town along a river, seen from a hill, with factory chimneys on the left and houses, a park and a rowing boat further along the river.",
-      "prompt": "The factory chimneys are on the upstream side, on the left. Smoke and dirty water travel downstream. Tap where the people who carry that cost are.",
+      "alt": "Illustration of a factory beside a river, with a pipe discharging dirty water and houses and a park further along the river.",
+      "prompt": "The factory is on the upstream side, on the left. Its dirty water travels down the river. Tap where the people who carry that cost are.",
       "targets": [
         {
-          "x": 78,
-          "y": 55,
-          "r": 13
+          "x": 76,
+          "y": 44,
+          "r": 12
         },
         {
-          "x": 77,
-          "y": 84,
-          "r": 10
+          "x": 94,
+          "y": 52,
+          "r": 8
+        },
+        {
+          "x": 57,
+          "y": 54,
+          "r": 8
         }
       ],
-      "hint": "Follow the river away from the chimneys.",
-      "explain": "Downstream, on the right, are houses, a riverside park and people out in a rowing boat. They didn't choose the smoke, but they live with it. That's a cost pushed onto someone else, often called an externality. Which way the river flows is given in the question, because a still picture can't show it.",
+      "hint": "Follow the river away from the factory.",
+      "explain": "Dirty water leaves the factory through a pipe and spreads along the river. Downstream, on the right, are houses and a park where people are walking. They didn't choose the dirty water, but they live beside it. That's a cost pushed onto someone else, often called an externality. Which way the river flows is given in the question, because a still picture can't show it.",
       "word": "Externality"
     },
     {
@@ -422,22 +480,22 @@
       "skill": "Picture round",
       "mode": "order",
       "img": "pic-16",
-      "alt": "Illustration of a bakery with shelves of loaves, a baker at a brick oven, and an open sack on the table.",
+      "alt": "Illustration of a bakery with a sack of flour, a bowl of dough, an open oven and shelves of loaves.",
       "prompt": "Tap the markers in the order the bread moves through the bakery, from start to finish.",
       "markers": [
         {
-          "x": 24,
-          "y": 74,
+          "x": 11,
+          "y": 68,
           "label": "B"
         },
         {
-          "x": 80,
-          "y": 42,
+          "x": 51,
+          "y": 46,
           "label": "C"
         },
         {
-          "x": 20,
-          "y": 22,
+          "x": 86,
+          "y": 36,
           "label": "A"
         }
       ],
@@ -478,26 +536,26 @@
       "skill": "Picture round",
       "mode": "order",
       "img": "pic-18",
-      "alt": "Illustration of a village shop with shelves of jars, baskets of fruit and vegetables, and a shopkeeper at a counter.",
+      "alt": "Illustration of a shop with a basket of fruit, a set of weighing scales, glass jars and a cash register.",
       "prompt": "Tap the markers in the order a sale happens, from the goods on display to paying.",
       "markers": [
         {
-          "x": 14,
-          "y": 74,
+          "x": 12,
+          "y": 51,
           "label": "B"
         },
         {
-          "x": 66,
-          "y": 62,
+          "x": 51,
+          "y": 51,
           "label": "A"
         },
         {
-          "x": 79,
-          "y": 60,
+          "x": 88,
+          "y": 47,
           "label": "C"
         }
       ],
-      "explain": "The fruit starts in the basket, is weighed on the scales, and is then paid for at the cash tin. A price change at the start of that little chain ends up with the person paying at the end.",
+      "explain": "The fruit starts in the basket, is weighed on the scales, and is then paid for at the cash register. A price change at the start of that little chain ends up with the person paying at the end.",
       "word": "Ripple"
     },
     {
@@ -506,18 +564,18 @@
       "skill": "Picture round",
       "mode": "tap",
       "img": "pic-19",
-      "alt": "Illustration of a busy outdoor street market with stalls, shoppers, a musician and tables outside a cafe.",
+      "alt": "Illustration of an outdoor market with several stalls, shoppers walking between them, a large tree and a building with a striped awning.",
       "prompt": "The stalls bring crowds into this street. Tap the customers of a permanent business that could gain from all those visitors.",
       "targets": [
         {
-          "x": 68,
-          "y": 60,
-          "r": 12
+          "x": 70,
+          "y": 77,
+          "r": 8
         },
         {
-          "x": 92,
-          "y": 62,
-          "r": 10
+          "x": 80,
+          "y": 85,
+          "r": 8
         }
       ],
       "hint": "Look to the right of the shoppers walking down the middle.",
