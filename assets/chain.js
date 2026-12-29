@@ -53,6 +53,7 @@
     countEl.textContent = `${list.length} of ${chains.length} chains`;
     listEl.innerHTML = list.length ? list.map((c) => `<button type="button" class="chain-item" data-open="${N.esc(c.id)}">
         <span class="t">${N.esc(c.title)}</span><span class="tr">${N.esc(c.trigger)}</span>
+        <span class="mini-path" aria-hidden="true">${c.steps.map((st, i) => `${i ? "<b>›</b>" : ""}<i style="--dc:${N.domainColor(st.domain)}" title="${N.esc(st.domain)}"></i>`).join("")}</span>
         <span class="meta">${c.domains.map(N.domainBadge).join("")}${N.evidenceBadge(c.strength)}<span class="badge">${c.steps.length} steps</span></span></button>`).join("")
       : `<div class="card empty">No chains match. Try removing a domain or clearing the filters.</div>`;
   }
@@ -82,6 +83,36 @@
     </div>`;
   }
 
+
+  function ripplePath(c) {
+    const total = c.steps.length;
+    const nodes = [`<button type="button" class="rp-node spark${state.step === -1 ? " cur" : ""}" data-goto="spark"><span class="rp-k">The spark</span><span class="rp-t">${N.esc(c.trigger)}</span></button>`];
+    c.steps.forEach((st, i) => {
+      const seen = state.reveal || i <= state.step;
+      const cur = !state.reveal && i === state.step;
+      nodes.push(`<span class="rp-arrow" aria-hidden="true">›</span><button type="button" class="rp-node${cur ? " cur" : ""}${seen ? "" : " hidden-step"}" data-goto="${i}" ${seen ? "" : "disabled"}>
+        <span class="rp-k">${N.esc(N.orderLabel(st.order))}</span>
+        <span class="rp-d"><i style="--dc:${N.domainColor(st.domain)}"></i>${seen ? N.esc(st.domain) : "?"}</span>
+        <span class="rp-t">${seen ? N.esc(st.event) : "Predict, then reveal"}</span></button>`);
+    });
+    return `<div class="ripple-path" role="group" aria-label="Ripple path">${nodes.join("")}</div>`;
+  }
+
+  function predictBox(c) {
+    if (state.reveal || state.step >= c.steps.length - 1) return "";
+    const next = c.steps[state.step + 1];
+    const pool = [];
+    [next.domain, ...c.domains, ...N.DOMAINS].forEach((d) => { if (!pool.includes(d)) pool.push(d); });
+    const opts = pool.slice(0, 3);
+    // stable shuffle by chain id so the right answer isn't always first
+    const seed = (c.id + state.step).split("").reduce((a, ch) => a + ch.charCodeAt(0), 0);
+    for (let i = opts.length - 1; i > 0; i--) { const j = (seed * (i + 3)) % (i + 1); [opts[i], opts[j]] = [opts[j], opts[i]]; }
+    const picked = state.predict;
+    return `<section class="card predict" id="predict"><b>Before the next ripple: which domain does it land in?</b>
+      <div class="choices">${opts.map((d) => `<button type="button" class="choice${picked ? (d === next.domain ? " right" : (d === picked ? " wrong" : "")) : ""}" data-predict="${N.esc(d)}" ${picked ? "disabled" : ""}><span class="dot" style="display:inline-block;width:9px;height:9px;border-radius:50%;background:${N.domainColor(d)};margin-right:7px"></span>${N.esc(d)}</button>`).join("")}</div>
+      ${picked ? `<p class="caveat" style="margin-bottom:0">${picked === next.domain ? "Yes. " : "Not this time. "}The next ripple lands in <b>${N.esc(next.domain)}</b>. Tap Next Step to see it.</p>` : `<p class="caveat" style="margin-bottom:0">Guess from the step you're on. Then reveal.</p>`}</section>`;
+  }
+
   function renderChain() {
     const c = chains.find((x) => x.id === state.chain);
     if (!c) { state.chain = null; show(false); return; }
@@ -95,9 +126,11 @@
       <section class="card chain-head"><div class="evidence-line">${c.domains.map(N.domainBadge).join("")}</div>
         <h2>${N.esc(c.title)}</h2>
         <div class="trigger"><span class="k">The spark</span><p>${N.esc(c.trigger)}</p></div></section>
+      ${ripplePath(c)}
       <div class="progress" role="group" aria-label="Steps">${c.steps.map((s, i) => `<button type="button" data-goto="${i}" class="${i < state.step || state.reveal ? "done" : ""}${i === state.step && !state.reveal ? " cur" : ""}" aria-label="Go to step ${i + 1}: ${N.esc(N.orderLabel(s.order))}"></button>`).join("")}</div>
       <div class="row-between"><span class="step-label" id="step-label">${state.reveal ? `All ${total} steps shown` : `Step ${state.step + 1} of ${total} · ${N.orderLabel(c.steps[state.step].order)} ripple`}</span></div>
       ${body}
+      ${predictBox(c)}
       <div class="controls">
         <button class="btn" id="prev" type="button" ${!state.reveal && state.step === 0 ? "disabled" : ""}>‹ Previous Step</button>
         <button class="btn primary" id="next" type="button" ${!state.reveal && last ? "disabled" : ""}>Next Step ›</button>
@@ -115,7 +148,7 @@
   }
 
   function openChain(id, step) {
-    state.chain = id; state.step = step || 0; state.reveal = false;
+    state.chain = id; state.step = step || 0; state.reveal = false; state.predict = null;
     writeHash(false); renderChain(); window.scrollTo({ top: 0 });
   }
 
@@ -144,11 +177,13 @@
     const c = chains.find((x) => x.id === state.chain); if (!c) return;
     const t = e.target.closest("button"); if (!t) return;
     if (t.id === "back") { state.chain = null; writeHash(false); show(false); window.scrollTo({ top: 0 }); return; }
-    if (t.id === "next") { if (state.reveal) { state.reveal = false; } else if (state.step < c.steps.length - 1) state.step++; }
+    if (t.id === "next") { if (state.reveal) { state.reveal = false; } else if (state.step < c.steps.length - 1) state.step++; state.predict = null; }
     else if (t.id === "prev") { if (state.reveal) { state.reveal = false; state.step = c.steps.length - 1; } else if (state.step > 0) state.step--; }
     else if (t.id === "reveal") { state.reveal = !state.reveal; }
     else if (t.id === "restart") { state.reveal = false; state.step = 0; }
-    else if (t.dataset.goto != null) { state.reveal = false; state.step = Number(t.dataset.goto); }
+    else if (t.dataset.goto === "spark") { return; }
+    else if (t.dataset.goto != null) { state.reveal = false; state.step = Number(t.dataset.goto); state.predict = null; }
+    else if (t.dataset.predict != null) { state.predict = t.dataset.predict; renderChain(); return; }
     else return;
     writeHash(true); renderChain();
   });

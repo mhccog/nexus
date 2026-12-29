@@ -30,7 +30,26 @@
       ${it.note ? `<p class="bf">${N.md(it.note)}</p>` : ""}${watch}</article>`;
   }
 
+
+  const TILE_ICON = {
+    "Code & tools": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"/></svg>',
+    "YouTube channels": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="m10.5 9.5 4.5 2.5-4.5 2.5z"/></svg>',
+    "Podcasts": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M6 11a6 6 0 0 0 12 0M12 17v4"/></svg>',
+    "Interactive and data sites": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="6" cy="7" r="2"/><circle cx="18" cy="7" r="2"/><circle cx="12" cy="17" r="2"/><path d="M8 8.5 10.5 15M16 8.5 13.5 15M8 7h8"/></svg>',
+    "Newsletters, communities and X": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="8" cy="9" r="2.5"/><circle cx="16" cy="9" r="2.5"/><path d="M4 19a4 4 0 0 1 8 0M12 19a4 4 0 0 1 8 0"/></svg>'
+  };
+  function renderTiles() {
+    const el = document.getElementById("learn-tiles");
+    if (!el) return;
+    const kinds = TABS.filter(([k]) => k !== "all");
+    el.innerHTML = kinds.map(([k, label]) => {
+      const n = k === "Code & tools" ? data.groups.filter((g) => g.kind === "repo").reduce((a, g) => a + g.items.length, 0) : data.groups.filter((g) => g.tab === k).reduce((a, g) => a + g.items.length, 0);
+      return `<button type="button" class="learn-tile" data-tile="${N.esc(k)}" aria-pressed="${tab === k}"><span class="li">${TILE_ICON[k] || ""}</span><b>${N.esc(label)}</b><span>${n} picks</span></button>`;
+    }).join("");
+  }
+
   function render() {
+    renderTiles();
     tabsEl.innerHTML = TABS.map(([k, label]) => `<button class="pill" role="tab" type="button" data-tab="${N.esc(k)}" aria-selected="${tab === k}">${label}</button>`).join("");
     const groups = data.groups.filter((g) => tab === "all" || g.tab === tab);
     const showRepos = tab === "all" || tab === "Code & tools";
@@ -45,6 +64,13 @@
     document.getElementById("learn-words").innerHTML = N.wordsList(words);
   }
 
+  document.getElementById("learn-tiles").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-tile]"); if (!b) return;
+    tab = tab === b.dataset.tile ? "all" : b.dataset.tile;
+    history.replaceState(null, "", tab === "all" ? location.pathname : "#" + encodeURIComponent(tab));
+    render();
+    document.getElementById("learn").scrollIntoView({ block: "start", behavior: "smooth" });
+  });
   tabsEl.addEventListener("click", (e) => {
     const b = e.target.closest("[data-tab]"); if (!b) return;
     tab = b.dataset.tab; history.replaceState(null, "", tab === "all" ? location.pathname : "#" + encodeURIComponent(tab)); render();

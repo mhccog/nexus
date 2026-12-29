@@ -53,6 +53,7 @@
   // Chrome: top bar, bottom tab bar, footer
   const ICONS = {
     home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/></svg>',
+    drills: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/></svg>',
     chain: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 14.5 14.5 9.5"/><path d="M8 12 6 14a3.5 3.5 0 0 0 5 5l2-2"/><path d="M16 12l2-2a3.5 3.5 0 0 0-5-5l-2 2"/></svg>',
     web: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="17" r="2.2"/><circle cx="19" cy="17" r="2.2"/><circle cx="12" cy="12.5" r="1.6"/><path d="M12 7.2v3.7M10.6 13.4 6.6 15.6M13.4 13.4l4 2.2"/></svg>',
     models: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12.5 9 5 9-5"/><path d="m3 16.5 9 5 9-5"/></svg>',
@@ -60,12 +61,13 @@
   };
   const NAV = [
     ["home", "./index.html", "Home"],
+    ["drills", "./drills.html", "Drills"],
     ["chain", "./chain.html", "Trace"],
     ["web", "./web.html", "Web"],
     ["models", "./models.html", "Models"],
     ["learn", "./learn.html", "Learn"]
   ];
-  const NAV_FULL = { home: "Home", chain: "Trace the Chain", web: "Connection Web", models: "Models", learn: "Learn & Watch" };
+  const NAV_FULL = { home: "Home", drills: "Drills", chain: "Trace the Chain", web: "Connection Web", models: "Models", learn: "Learn & Watch" };
 
   N.mountChrome = () => {
     const page = document.body.dataset.page;
@@ -84,7 +86,7 @@
     const foot = document.querySelector("[data-foot]");
     if (foot) {
       foot.className = "site";
-      foot.innerHTML = `Nexus · learn how everything connects. Every chain carries its evidence rating and sources. Works offline once loaded.`;
+      foot.innerHTML = `Nexus · learn how everything connects. Every chain carries its evidence rating and sources. Works offline once loaded. <a href="./drills.html#credits-fold">Picture credits</a>`;
     }
   };
 

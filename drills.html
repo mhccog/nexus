@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#F7F8FA">
+<meta name="description" content="Nexus drills: 20 picture rounds in 4 short sessions. The picture is the puzzle.">
+<title>Drills · Nexus</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Nexus">
+<link rel="stylesheet" href="./assets/style.css">
+</head>
+<body data-page="drills">
+<a class="skip" href="#main">Skip to content</a>
+<header data-top></header>
+<main id="main">
+  <div id="drill-home">
+    <section class="page-head">
+      <span class="eyebrow">✦ 20 picture rounds · 4 short sessions</span>
+      <h1>Drills</h1>
+      <p class="lead"><b>The point:</b> the picture is the puzzle. Look, decide, then see why.</p>
+    </section>
+    <div id="progress-map" class="card pmap" aria-label="Your progress"></div>
+    <div id="session-list" class="sessions"></div>
+    <details class="fold card">
+      <summary>How the drills work</summary>
+      <div class="fold-body">
+        <p>Each session has five rounds and takes a few minutes. You might tap a spot, pick an answer, tap two things that belong together, or put markers in order.</p>
+        <p>Feedback comes straight away, with the reason. A round counts as solved when you get it right. You can replay any session.</p>
+        <p>Some pictures are illustrations made for Nexus. They are not photos of real places. The real photos are credited below.</p>
+      </div>
+    </details>
+    <details class="fold card" id="credits-fold">
+      <summary>Picture credits</summary>
+      <div class="fold-body" id="credits"></div>
+    </details>
+  </div>
+  <div id="drill-play" hidden></div>
+</main>
+<footer data-foot></footer>
+<nav data-tabs></nav>
+<script src="./assets/common.js"></script>
+<script src="./assets/drills.js"></script>
+</body>
+</html>
